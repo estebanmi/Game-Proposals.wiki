@@ -1,34 +1,31 @@
 ## Game Vision
-Juego de plataformas, de ritmo alto, mezcla de [Super MeatBoy](https://www.youtube.com/watch?v=snaionoxjos) + [Mario Maker](https://www.youtube.com/watch?v=LIeqztXkzu0) con algunas mecánicas de [Snake Rattle & Roll](https://www.youtube.com/watch?v=r1aFoGEWHFA). El jugador controla un pollito que introducen en una máquina de matar pollitos. A la vez que juega se reproducen 5/10/20 repeticiones ([referencia](https://www.youtube.com/watch?v=92R_5uuQltQ)) de pollitos que son grabaciones de partidas de otros jugadores (posibles amigos de facebook) para dar la impresión de que hay muchos pollitos. sirve para fomentar la competición y como guía para el jugador.
+blablablalbalblalbal
 
 
 ## How it works?
-La entrada al nivel es la misma salida. El nivel se gira (la dirección y los grados dependen de la complejidad del nivel) para conseguir alcanzar la entrada de nuevo y salir de la máquina. 
+blalbalbalblablablalbla
 
-Para accionar el botón que gira el nivel (o botones con más peso para volver a girar) el jugador tiene que conseguir tantos kikos (monedas) como requiera dicho botón. El pollito engorda con la ingesta de kikos reduciendo sus capacidad de aleteo para incrementar la dificultad exponencialmente (se pierde la ayuda a medida que se avanza el nivel).
+blabalbalba
+![](https://image.ibb.co/eqvgPb/ouijaMap.jpg)
 
-El pollito tiene salto y con el mismo botón aletea para mantenerse más tiempo en el aire ([Mario mapache](https://www.youtube.com/watch?v=j7ovvGmV7Wg) de Super Mario 3).
+blablabla
+![](https://image.ibb.co/fSghVG/ouija_VRVision.jpg)
 
-Los pollitos IA (grabaciones de otros jugadores) se pausan en el botón hasta que el jugador lo alcanza para que no haya problemas de verticalidad entre jugador y repeticiones. 
-
-Posible editor de niveles para fomentar la rejugabilidad y la comunidad de jugadores (igual que Mario Maker). 
-
-![](https://image.ibb.co/g4iCxw/polloMap.jpg)
+blablablablabla
+![](https://image.ibb.co/hkqWPb/ouija_No_VRCam.jpg)
 
 ## Sample Screens
-![](https://image.ibb.co/jjzPAG/pollo_Sample1.jpg)
-![](https://preview.ibb.co/dQncVG/pollo_Sample2.jpg)
-![](https://image.ibb.co/i314AG/pollo_Sample3.jpg)
+![](https://image.ibb.co/dwaRqG/ouija_Sample_Scene.jpg)
+
 
 ## Pros
 
-* Unity
-* Juego de plaformas
-* Arte muy abordable
-* Posible rejugabilidad infinita
+* VR
+* Partidas locales con amigos
+* Arte desafiante
 
 ## Cons
 
-* Social
-* Crear una tool para que los jugadores creen sus propios niveles.
-* Servidores para gestionar las repeticiones y los niveles creados por la comunidad.
+* VR
+* Arte realista
+* Unreal Engine

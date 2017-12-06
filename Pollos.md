@@ -3,8 +3,11 @@ Juego de plataformas, de ritmo alto, mezcla de Super Meatboy + Mario Maker. El j
 
 ## How it works?
 La entrada al nivel es la misma salida. El nivel se gira (la dirección y los grados dependen de la complejidad del nivel) para conseguir alcanzar la entrada de nuevo y salir de la máquina. 
-Para accionar el botón que gira el nivel (o botones con más peso para volver a girar) el jugador tiene que conseguir tantos kikos (monedas) como requiera dicho botón.
+
+Para accionar el botón que gira el nivel (o botones con más peso para volver a girar) el jugador tiene que conseguir tantos kikos (monedas) como requiera dicho botón. El pollito engorda con la ingesta de kikos reduciendo sus capacidad de aleteo para incrementar la dificultad exponencialmente (se pierde la ayuda a medida que se avanza el nivel).
+
 El pollito tiene salto y con el mismo botón aletea para mantenerse más tiempo en el aire (mario mapache de Super Mario 3).
+
 Los pollitos IA (grabaciones de otros jugadores) se pausan en el botón hasta que el jugador lo alcanza para que no haya problemas de verticalidad entre jugador y repeticiones. 
 ![](https://image.ibb.co/g4iCxw/polloMap.jpg)
 

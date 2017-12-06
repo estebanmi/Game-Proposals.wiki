@@ -11,13 +11,13 @@ Los NO-VR players exploran y registran la casa para encontrar indicios, colocar 
 Los NO-VR players combaten "a ciegas" al espectro y se esconden de él en armarios/camas/etc.
 
 
-blabalbalba
+House Map
 ![](https://image.ibb.co/eqvgPb/ouijaMap.jpg)
 
-blablabla
+VR Vision
 ![](https://image.ibb.co/fSghVG/ouija_VRVision.jpg)
 
-blablablablabla
+TV screen
 ![](https://image.ibb.co/hkqWPb/ouija_No_VRCam.jpg)
 
 ## Sample Screens

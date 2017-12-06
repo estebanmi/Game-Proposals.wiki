@@ -10,6 +10,8 @@ El pollito tiene salto y con el mismo botón aletea para mantenerse más tiempo 
 
 Los pollitos IA (grabaciones de otros jugadores) se pausan en el botón hasta que el jugador lo alcanza para que no haya problemas de verticalidad entre jugador y repeticiones. 
 
+Posible editor de niveles para fomentar la rejugabilidad y la comunidad de jugadores (igual que Mario Maker). 
+
 ![](https://image.ibb.co/g4iCxw/polloMap.jpg)
 
 ## Sample Screens

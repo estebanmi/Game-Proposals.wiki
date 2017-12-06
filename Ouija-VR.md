@@ -6,9 +6,13 @@ El VR player observa su entorno intentando encontrar pistas para indicar al rest
 
 El VR player va indicando a los jugadores cuando el espectro les persigue y está a punto de atraparles para que se escondan o se defiendan. 
 
+Reference: [PlayStation VR Horror Games](https://www.youtube.com/watch?v=aaJKqrN-pBo)
+
 Los NO-VR players exploran y registran la casa para encontrar indicios, colocar trampas.
 
 Los NO-VR players combaten "a ciegas" al espectro y se esconden de él en armarios/camas/etc.
+
+Reference: [Mario Party 5: Flower Shower](https://www.youtube.com/watch?v=GGSdcs7-yWQ)
 
 
 House Map

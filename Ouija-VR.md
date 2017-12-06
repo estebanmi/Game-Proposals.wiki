@@ -1,5 +1,7 @@
 ## Game Vision
-Juego de realidad virtual en el que un jugador juega el papel de médium con las gafas VR y el resto juegan en la pantalla con cámara cenital. El objetivo es encontrar indicios de que en la casa reside un espectro y colaborar para descubrirlo/evitarlo/eliminarlo.
+Juego de realidad virtual en el que un jugador juega el papel de médium con las gafas VR y el resto juegan en la pantalla con cámara cenital. El objetivo es encontrar indicios de que en la casa reside un espectro y colaborar para descubrirlo/evitarlo/eliminarlo. 
+
+Para ello usaran una tabla de Ouija todos juntos para comunicarse con el más allá e incitarlo a salir.
 
 ## How it works?
 
@@ -18,6 +20,14 @@ Juego de realidad virtual en el que un jugador juega el papel de médium con las
 * Combaten "a ciegas" al espectro y se esconden de él en armarios/camas/etc.
 
 * Reference: [Mario Party 5: Flower Shower](https://www.youtube.com/watch?v=GGSdcs7-yWQ)
+
+**3 STAGES**
+
+1. Provocar al espectro
+
+1. Reunir una serie de elementos ocultos por la casa
+
+1. Combatir al espectro
 
 
 House Map

@@ -30,4 +30,5 @@ Posible editor de niveles para fomentar la rejugabilidad y la comunidad de jugad
 ## Cons
 
 * Social
-* Necesita algún tipo de sistema para cargar reproducciones de otros jugadores (servidores).
+* Crear una tool para que los jugadores creen sus propios niveles.
+* Servidores para gestionar las repeticiones y los niveles creados por la comunidad.

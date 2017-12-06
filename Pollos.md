@@ -1,5 +1,6 @@
 ## Game Vision
-Juego de plataformas, de ritmo alto, mezcla de Super Meatboy + Mario Maker con algunas mecánicas de Snake Rattle & Roll. El jugador controla un pollito que introducen en una máquina de matar pollitos. A la vez que juega se reproducen 5/10/20 repeticiones de pollitos que son grabaciones de partidas de otros jugadores (posibles amigos de facebook) para dar la impresión de que hay muchos pollitos. sirve para fomentar la competición y como guía para el jugador.
+Juego de plataformas, de ritmo alto, mezcla de [Super MeatBoy](https://www.youtube.com/watch?v=snaionoxjos) + Mario Maker con algunas mecánicas de Snake Rattle & Roll. El jugador controla un pollito que introducen en una máquina de matar pollitos. A la vez que juega se reproducen 5/10/20 repeticiones de pollitos que son grabaciones de partidas de otros jugadores (posibles amigos de facebook) para dar la impresión de que hay muchos pollitos. sirve para fomentar la competición y como guía para el jugador.
+
 
 ## How it works?
 La entrada al nivel es la misma salida. El nivel se gira (la dirección y los grados dependen de la complejidad del nivel) para conseguir alcanzar la entrada de nuevo y salir de la máquina. 

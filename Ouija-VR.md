@@ -2,17 +2,22 @@
 Juego de realidad virtual en el que un jugador juega el papel de médium con las gafas VR y el resto juegan en la pantalla con cámara cenital. El objetivo es encontrar indicios de que en la casa reside un espectro y colaborar para descubrirlo/evitarlo/eliminarlo.
 
 ## How it works?
-El VR player observa su entorno intentando encontrar pistas para indicar al resto de jugadores.
 
-El VR player va indicando a los jugadores cuando el espectro les persigue y está a punto de atraparles para que se escondan o se defiendan. 
+**VR Player (Médium)**
 
-Reference: [PlayStation VR Horror Games](https://www.youtube.com/watch?v=aaJKqrN-pBo)
+* Observa su entorno intentando encontrar pistas para indicar al resto de jugadores.
 
-Los NO-VR players exploran y registran la casa para encontrar indicios, colocar trampas.
+* Va indicando a los jugadores cuando el espectro les persigue y está a punto de atraparles para que se escondan o se defiendan. 
 
-Los NO-VR players combaten "a ciegas" al espectro y se esconden de él en armarios/camas/etc.
+* Reference: [PlayStation VR Horror Games](https://www.youtube.com/watch?v=aaJKqrN-pBo)
 
-Reference: [Mario Party 5: Flower Shower](https://www.youtube.com/watch?v=GGSdcs7-yWQ)
+**NO-VR Players**
+
+* Rxploran y registran la casa para encontrar indicios, colocar trampas.
+
+* Combaten "a ciegas" al espectro y se esconden de él en armarios/camas/etc.
+
+* Reference: [Mario Party 5: Flower Shower](https://www.youtube.com/watch?v=GGSdcs7-yWQ)
 
 
 House Map

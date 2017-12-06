@@ -20,5 +20,14 @@ Posible editor de niveles para fomentar la rejugabilidad y la comunidad de jugad
 ![](https://preview.ibb.co/dQncVG/pollo_Sample2.jpg)
 ![](https://image.ibb.co/i314AG/pollo_Sample3.jpg)
 
-## Pros/Cons
-blablablabla
+## Pros
+
+* Unity
+* Juego de plaformas
+* Arte muy abordable
+* Posible rejugabilidad infinita
+
+## Cons
+
+* Social
+* Necesita algún tipo de sistema para cargar reproducciones de otros jugadores (servidores).

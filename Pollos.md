@@ -9,6 +9,7 @@ Para accionar el botón que gira el nivel (o botones con más peso para volver a
 El pollito tiene salto y con el mismo botón aletea para mantenerse más tiempo en el aire (mario mapache de Super Mario 3).
 
 Los pollitos IA (grabaciones de otros jugadores) se pausan en el botón hasta que el jugador lo alcanza para que no haya problemas de verticalidad entre jugador y repeticiones. 
+
 ![](https://image.ibb.co/g4iCxw/polloMap.jpg)
 
 ## Sample Screens

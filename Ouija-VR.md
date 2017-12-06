@@ -11,6 +11,7 @@ Para ello usaran una tabla de Ouija todos juntos para comunicarse con el más al
 **Art Videogame References:**
 
 * [Damned (Steam)](https://www.youtube.com/watch?v=V0kwPVa4baU)
+* [Resident Evil](https://www.youtube.com/watch?v=IjxFtFwY6jk)
 
 Specter Samples:
 ![](https://vignette.wikia.nocookie.net/vedmak/images/b/bc/IMG_20140527_091143.jpg/revision/latest?cb=20170109125630)

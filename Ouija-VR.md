@@ -29,6 +29,14 @@ Para ello usaran una tabla de Ouija todos juntos para comunicarse con el más al
 
 1. Combatir al espectro
 
+Al principio de cada fase los jugadores se reúnen para usar la Ouija. 
+
+Durante la fase 1 los jugadores intentar provocar actividades paranormales para que el médium pueda averiguar ciertas pistas.
+
+Durante la fase 2 los jugadores intentan reunir una serie de elementos para resolver un puzzle y "crear" un arma o elemento que les revele al espectro. El médium advierte cuando persigue al resto de jugadores para que se escondan, lo ahuyenten o les diga dónde se encuentra.
+
+Durante la fase 3 Los jugadores en equipo con mecánicas cruzadas entre VR y el resto combaten al espectro que ya todos pueden ver para eliminarlo.
+
 
 House Map
 ![](https://image.ibb.co/eqvgPb/ouijaMap.jpg)

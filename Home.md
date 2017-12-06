@@ -1,1 +1,3 @@
-Welcome to the Proposals wiki!
+## Games:
+
+* [Pollos](https://github.com/estebanmi/Proposals/wiki/Pollos)

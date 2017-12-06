@@ -3,6 +3,14 @@ Juego de realidad virtual en el que un jugador juega el papel de médium con las
 
 Para ello usaran una tabla de Ouija todos juntos para comunicarse con el más allá e incitarlo a salir.
 
+**Film References:**
+
+* [Paranormal Activity](https://www.youtube.com/watch?v=gbYt5U3zL-M)
+* [Expediente Warren: El Caso Enfield (The Conjuring)](https://www.youtube.com/watch?v=6Gvs0LEk3Ww)
+
+Specter Sample:
+![](https://vignette.wikia.nocookie.net/vedmak/images/b/bc/IMG_20140527_091143.jpg/revision/latest?cb=20170109125630)
+
 ## How it works?
 
 **VR Player (Médium)**

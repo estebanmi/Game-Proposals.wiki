@@ -1,5 +1,13 @@
 ## Game Vision
-blablablalbalblalbal
+Juego de realidad virtual en el que un jugador juega el papel de médium con las gafas VR y el resto juegan en la pantalla con cámara cenital. 
+
+El VR player observa su entorno intentando encontrar pistas para indicar al resto de jugadores.
+
+El VR player va indicando a los jugadores cuando el espectro les persigue y está a punto de atraparles para que se escondan o se defiendan. 
+
+Los NO-VR players exploran y registran la casa para encontrar indicios, colocar trampas.
+
+Los NO-VR players combaten "a ciegas" al espectro y se esconden de él en armarios/camas/etc.
 
 
 ## How it works?

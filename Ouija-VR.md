@@ -8,8 +8,9 @@ Para ello usaran una tabla de Ouija todos juntos para comunicarse con el más al
 * [Paranormal Activity](https://www.youtube.com/watch?v=gbYt5U3zL-M)
 * [Expediente Warren: El Caso Enfield (The Conjuring)](https://www.youtube.com/watch?v=6Gvs0LEk3Ww)
 
-Specter Sample:
+Specter Samples:
 ![](https://vignette.wikia.nocookie.net/vedmak/images/b/bc/IMG_20140527_091143.jpg/revision/latest?cb=20170109125630)
+![](https://vignette.wikia.nocookie.net/wowwiki/images/e/e8/Hungering_wraith.jpg/revision/latest?cb=20060819062545)
 
 ## How it works?
 

@@ -29,7 +29,7 @@ Specter Samples:
 
 **NO-VR Players**
 
-* Rxploran y registran la casa para encontrar indicios, colocar trampas.
+* Exploran y registran la casa para encontrar indicios, colocar trampas.
 
 * Combaten "a ciegas" al espectro y se esconden de él en armarios/camas/etc.
 

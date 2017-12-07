@@ -3,6 +3,11 @@
 
 ## How it works?
 
+**Zombie classes**
+
+* Simple zombie
+* Z (rápidos y agresivos, guardan objectivos)
+* Horde (montón de zombies que patrullan juntos bloqueando la calle entera)
 
 ## Sample Screens
 

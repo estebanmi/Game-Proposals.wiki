@@ -9,7 +9,7 @@ Para accionar el botón que gira el nivel (o botones con más peso para volver a
 
 El pollito tiene salto y con el mismo botón aletea para mantenerse más tiempo en el aire ([Mario mapache](https://www.youtube.com/watch?v=j7ovvGmV7Wg) de Super Mario 3).
 
-Los pollitos IA (grabaciones de otros jugadores) se pausan en el botón hasta que el jugador lo alcanza para que no haya problemas de verticalidad entre jugador y repeticiones. 
+Los pollitos IA (grabaciones de otros jugadores) son más oscuros (para diferenciar) y se pausan en el botón hasta que el jugador lo alcanza para que no haya problemas de verticalidad entre jugador y repeticiones. 
 
 Posible editor de niveles para fomentar la rejugabilidad y la comunidad de jugadores (igual que Mario Maker). 
 

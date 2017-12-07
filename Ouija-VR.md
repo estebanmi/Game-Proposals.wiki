@@ -22,7 +22,7 @@ Specter Samples:
 
 **VR Player (Médium)**
 
-* Observa su entorno intentando encontrar pistas para indicar al resto de jugadores.
+* Permanece inmóvil y observa su entorno intentando encontrar pistas para indicar al resto de jugadores.
 
 * Va indicando a los jugadores cuando el espectro les persigue y está a punto de atraparles para que se escondan o se defiendan. 
 
@@ -44,7 +44,7 @@ Specter Samples:
 
 1. Combatir al espectro
 
-Al principio de cada fase los jugadores se reúnen para usar la Ouija. 
+Al principio de cada fase los jugadores se reúnen para usar la Ouija. Esto funciona como pausa y momento de establecer estrategias entre fases. También se contacta con el espectro para intentar calmarlo o provocarlo. (Posible momento para reemplazar la tabla de Ouija en otra habitación, aunque así se perdería el campo de visión general que se tiene desde la sala principal).
 
 Durante la fase 1 los jugadores intentar provocar actividades paranormales para que el médium pueda averiguar ciertas pistas.
 

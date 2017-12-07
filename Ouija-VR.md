@@ -67,6 +67,7 @@ TV screen
 
 ## Posibles features:
 * Que se pueda contactar con diferentes entes al azar, espectros, familiares, demonios...
+* Diferentes clases para los NO-VR players: cura, policía, mayordomo, etc...
 
 ## Pros
 

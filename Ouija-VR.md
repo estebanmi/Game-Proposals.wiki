@@ -65,6 +65,8 @@ TV screen
 ## Sample Screens
 ![](https://image.ibb.co/dwaRqG/ouija_Sample_Scene.jpg)
 
+## Posibles features:
+* Que se pueda contactar con diferentes entes al azar, espectros, familiares, demonios...
 
 ## Pros
 

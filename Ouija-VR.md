@@ -7,6 +7,7 @@ Para ello usaran una tabla de Ouija todos juntos para comunicarse con el más al
 
 * [Paranormal Activity](https://www.youtube.com/watch?v=gbYt5U3zL-M)
 * [Expediente Warren: El Caso Enfield (The Conjuring)](https://www.youtube.com/watch?v=6Gvs0LEk3Ww)
+* [Ouija 2: Origin of Evil - VR 360](https://www.youtube.com/watch?v=digFHDPAPn0)
 
 **Art Videogame References:**
 

@@ -9,6 +9,11 @@
 * Z (rápidos y agresivos, guardan objectivos)
 * Horde (montón de zombies que patrullan juntos bloqueando la calle entera)
 
+## Ideas varias
+
+* Mezcla con Pac-Man (hordas de zombies, imposibles de eliminar a no ser que se tenga un arma/hab muy fuerte lenta que funciona a modo de bloquador de calle obligando al jugador a tomar caminos alternativos). Estas hordas son manipulables haciendo algo que llame la atención, como explotar un coche o hacer un gran fuego
+* Rescate de supervivientes que se convierten en followers y dan puntos extras o hab
+
 ## Sample Screens
 
 ## Pros

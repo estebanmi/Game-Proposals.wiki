@@ -7,5 +7,5 @@
 * [Pollos](https://github.com/estebanmi/Proposals/wiki/Pollos)
 * [Dark Twins](https://github.com/estebanmi/Dark-Twins/wiki)
 * [Ouija VR](https://github.com/estebanmi/Proposals/wiki/Ouija-VR)
-* [Zombies](https://github.com/estebanmi/Proposals/wiki/Zombis)
+* [Zombies](https://github.com/estebanmi/Proposals/wiki/Zombies)
 * [Clementine](https://github.com/estebanmi/Proposals/wiki/Clementine)

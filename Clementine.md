@@ -7,7 +7,7 @@ Referencias MUY IMPORTANTE!!!
 
 ## Ideas varias
 
-* Posible barra de luz (cordura), simboliza la vida del jugador, menos luz == paranoia++;
+* Posible barra de luz (cordura), simboliza la vida del jugador (menos luz == paranoia++);
 * Cuando recibe daño se llevan una copia ([Referencia 1:09](https://www.youtube.com/watch?v=nUSVuPiKbcI)) y el player pierde luz, 3 grados
 * [Referencia visual](https://www.yatzer.com/The-Depth-maps-of-Kazuki-Takamatsu)
 * Cámaras fijas estilo [God of War](https://www.youtube.com/watch?v=TXYGd6AlAZk) o [Dante's Inferno](https://www.youtube.com/watch?v=uyW54uNhyHc)

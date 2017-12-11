@@ -1,3 +1,10 @@
+## Game Vision
+
+Referencias MUY IMPORTANTE!!!
+
+* [Don't Starve](https://www.youtube.com/watch?v=CYfhhXMLGnI)
+* [Limbo](https://www.youtube.com/watch?v=wUc7hQvBdNs)
+
 ## Ideas varias
 
 * Usar los espíritus (coins) a modo de bengala para generar espacios de luz por un tiempo limitado

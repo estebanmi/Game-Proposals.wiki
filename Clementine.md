@@ -7,7 +7,7 @@ Referencias MUY IMPORTANTE!!!
 
 ## Ideas varias
 
-* Usar los espíritus (coins) a modo de bengala para generar espacios de luz por un tiempo limitado
+* Posible barra de luz (cordura), simboliza la vida del jugador, menos luz == paranoia++;
 * [Referencia visual](https://www.yatzer.com/The-Depth-maps-of-Kazuki-Takamatsu)
 * Cámaras fijas estilo [God of War](https://www.youtube.com/watch?v=TXYGd6AlAZk) o [Dante's Inferno](https://www.youtube.com/watch?v=uyW54uNhyHc)
 * Lanza una bola de luz que puede hacer volver a ella en plan boomerang cuando quiera, es su forma de defenderse (atacar) a las sombras

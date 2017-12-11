@@ -18,8 +18,7 @@ Referencias (art)
 * Cuando recibe daño se llevan una copia (Referencia 1:09 [Final Fantasy: La fuerza interior](https://www.youtube.com/watch?v=nUSVuPiKbcI)) y el player pierde luz (3 grados)
 * Cámaras fijas estilo [God of War](https://www.youtube.com/watch?v=TXYGd6AlAZk) o [Dante's Inferno](https://www.youtube.com/watch?v=uyW54uNhyHc)
 * Lanza una bola de luz que puede hacer volver a ella en plan boomerang cuando quiera, es su forma de defenderse (atacar) a las sombras
-![](https://image.ibb.co/kC03cw/Toss_Light_Mech.jpg)
-* Tiene salto 
+![](https://image.ibb.co/kC03cw/Toss_Light_Mech.jpg) 
 * Cienpies por delante de la pantalla (borroso)
 ![](https://image.ibb.co/fBDpHw/CENTIPEDE.jpg)
 * Boss araña que indica por donde atacará pasando primero por delante de la pantalla (borroso)

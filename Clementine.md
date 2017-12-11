@@ -7,6 +7,7 @@ Referencias MUY IMPORTANTE!!! (videogames)
 
 Referencias (films)
 * [Ghost (1990)](https://www.youtube.com/watch?v=L1-mk4inrl0)
+* [Ghost Ending](https://www.youtube.com/watch?v=-Y2wqkD2KVM)
 
 Referencias (art)
 * [The Depth maps of Kazuki Takamatsu](https://www.yatzer.com/The-Depth-maps-of-Kazuki-Takamatsu)

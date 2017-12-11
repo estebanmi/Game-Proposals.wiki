@@ -22,6 +22,6 @@ Referencias (art)
 * Cienpies por delante de la pantalla (borroso), al pasar sonido estridente (miedo/susto)
 ![](https://image.ibb.co/fBDpHw/CENTIPEDE.jpg)
 * Boss araña que indica por donde atacará pasando primero por delante de la pantalla (borroso)
-* mana rojo como coin
+* Posible Coin del juego
 ![](http://makotama.c.blog.so-net.ne.jp/_images/blog/_980/makotama/BINCHOTAN200220015-a6a4c.jpg?c=a705)
 ![](https://www.comunidadumbria.com/imgs/fotos/14073.jpg)

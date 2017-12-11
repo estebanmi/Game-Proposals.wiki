@@ -8,6 +8,7 @@
 * Tiene salto 
 * Cuando recibe daño se llevan una copia ([Referencia 1:09](https://www.youtube.com/watch?v=nUSVuPiKbcI)) y el player pierde luz, 3 grados
 * Cienpies por delante de la pantalla (borroso)
+![](https://image.ibb.co/fBDpHw/CENTIPEDE.jpg)
 * Boss araña que indica por donde atacará pasando primero por delante de la pantalla (borroso)
 * mana rojo como coin
 ![](http://makotama.c.blog.so-net.ne.jp/_images/blog/_980/makotama/BINCHOTAN200220015-a6a4c.jpg?c=a705)

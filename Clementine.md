@@ -2,5 +2,11 @@
 
 * Usar los espíritus (coins) a modo de bengala para generar espacios de luz por un tiempo limitado
 * [Referencia visual](https://www.yatzer.com/The-Depth-maps-of-Kazuki-Takamatsu)
-*
-*
+* Cámaras fijas estilo [God of War](https://www.youtube.com/watch?v=TXYGd6AlAZk) o [Dante's Inferno](https://www.youtube.com/watch?v=uyW54uNhyHc)
+* Lanza una bola de luz que puede hacer volver a ella en plan boomerang cuando quiera, es su forma de defenderse (atacar) a las sombras
+* Tiene salto 
+* Cuando recibe daño se llevan una copia ([Referencia 1:09](https://www.youtube.com/watch?v=nUSVuPiKbcI)) y el player pierde luz, 3 grados
+* Cienpies por delante de la pantalla (borroso)
+* Boss araña que indica por donde atacará pasando primero por delante de la pantalla (borroso)
+* mana rojo como coin
+![](http://makotama.c.blog.so-net.ne.jp/_images/blog/_980/makotama/BINCHOTAN200220015-a6a4c.jpg?c=a705)

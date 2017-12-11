@@ -6,7 +6,7 @@ Referencias MUY IMPORTANTE!!! (videogames)
 * [Limbo](https://www.youtube.com/watch?v=wUc7hQvBdNs)
 
 Referencias (films)
-*
+* [Ghost (1990)](https://www.youtube.com/watch?v=L1-mk4inrl0)
 
 Referencias (art)
 * [The Depth maps of Kazuki Takamatsu](https://www.yatzer.com/The-Depth-maps-of-Kazuki-Takamatsu)

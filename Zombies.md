@@ -7,6 +7,13 @@ Cuatro jugadores se enfrentan/colaboran por reunir todos los elementos (Quest it
 
 Los jugadores pueden entrar en las casas para registrarlas (encontrar Quest items/Armas/NPCs) o para esconderse y evitar una horda que pasa (esto le hará perder un tiempo valioso), **pero nunca** se muestran los interiores simplemente se señaliza que el jugador se encuentra en su interior.
 
+* Las Hordas actúan como fantasmas de Pac-Man bloqueando caminos y generando zombies a su paso
+* Los Zetas son muy peligrosos es mejor evitarlos o engañarlos
+* Sin la mochila solo se puede transportar un Quest item
+* Al morir se reaparece en el centro (zona segura) y se pierden los Quest items que se almacenan juntos en el edificio mas cercano
+* La muerte de un jugador genera un Z
+* Cada 2 minutos entra una horda nueva por una esquina del mapa
+
 Logic Map
 ![](https://preview.ibb.co/dT7E0G/LogicMap.jpg)
 

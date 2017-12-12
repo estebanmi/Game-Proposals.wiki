@@ -3,6 +3,9 @@
 
 ## How it works?
 
+Logic Map
+![](https://preview.ibb.co/dT7E0G/LogicMap.jpg)
+
 **Zombie classes**
 
 * Simple zombie

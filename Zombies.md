@@ -17,6 +17,12 @@ Los jugadores pueden entrar en las casas para registrarlas (encontrar Quest item
 Logic Map
 ![](https://preview.ibb.co/dT7E0G/LogicMap.jpg)
 
+## City
+
+La ciudad sería modular como en Zombis!!! el juego de mesa
+![](http://www.heroquest.es/temporal/OtrosJuegos/Zombies/foto_zombies_004.jpg)
+![](http://cf.geekdo-images.com/images/pic184438_md.jpg)
+
 **Zombie classes**
 
 * Simple zombie

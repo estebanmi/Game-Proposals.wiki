@@ -14,6 +14,7 @@ Cuatro jugadores se enfrentan/colaboran por reunir todos los elementos (Quest it
 * Si un jugador pierde toda su salud pierde los Quest Items (estos se sitúan juntos en el edificio más cercano) y reaparece en la zona segura del centro del mapa
 * Un jugador "infectado" no puede subir al helicóptero, se ve afectado por los items y poderes especiales contra zombies y aparece un Z de su cadáver al morir.
 * Los jugadores pueden entrar en las casas para registrarlas (encontrar Quest items/Armas/NPCs) o para esconderse de una horda (esto le hará perder un tiempo valioso), **pero nunca** se muestran los interiores simplemente se señaliza que el jugador se encuentra en su interior.
+* Posible zona segura en forma de iglesia por el mapa donde puede entrar cualquier número de jugadores y refugiarse de todo peligro (recupera la salud lentamente) 
 
 * Posibles Quest Items:
   * Documentos secretos: Le rebela al jugar (HUD) donde se hayan el resto de elementos

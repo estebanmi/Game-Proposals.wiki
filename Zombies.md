@@ -14,7 +14,7 @@ Los jugadores pueden entrar en las casas para registrarlas (encontrar Quest item
 * La muerte de un jugador genera un Z
 * Cada 2 minutos entra una horda nueva por una esquina del mapa
 
-* Posible mecánica de poder de gemela de clones. Deja por donde pasa una imagen espiritual de sí misma inmóvil que actúa como torreta y/o señuelo (Referencia 00:25 [HOTS: Chromie](https://www.youtube.com/watch?v=_RzrY3g2e5E))
+* Posible mecánica de poder de gemela de clones. Deja por donde pasa una imagen espiritual de sí misma inmóvil que actúa como señuelo y dispara donde apunta el jugador (Referencia 00:25 [HOTS: Chromie](https://www.youtube.com/watch?v=_RzrY3g2e5E))
 ![](https://image.ibb.co/nycK26/chromie_fire.jpg)
 
 Logic Map

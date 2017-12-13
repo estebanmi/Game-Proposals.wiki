@@ -8,9 +8,12 @@ Cuatro jugadores se enfrentan/colaboran por reunir todos los elementos (Quest it
 
 ## How it works?
 
-Shooter cenital estilo [Alien Swarm](https://www.youtube.com/watch?v=v8Y91cbSjoM), Los jugadores cuentan con armas y/o poderes para combatir a los enemigos. Los jugadores tienen una barra de **salud** y un estado de **infección**. Si un jugador pierde toda su salud pierde los Quest Items (estos se sitúan juntos en el edificio más cercano) y reaparece en la zona segura del centro del mapa. Un jugador "infectado" no puede subir al helicóptero, se ve afectado por los items y poderes especiales contra zombies y aparece un Z de su cadáver al morir.
-
-Los jugadores pueden entrar en las casas para registrarlas (encontrar Quest items/Armas/NPCs) o para esconderse y evitar una horda que pasa (esto le hará perder un tiempo valioso), **pero nunca** se muestran los interiores simplemente se señaliza que el jugador se encuentra en su interior.
+* Shooter cenital estilo [Alien Swarm](https://www.youtube.com/watch?v=v8Y91cbSjoM)
+* Los jugadores cuentan con armas y/o poderes para combatir a los enemigos
+* Los jugadores tienen una barra de **salud** y un estado de **infección**
+* Si un jugador pierde toda su salud pierde los Quest Items (estos se sitúan juntos en el edificio más cercano) y reaparece en la zona segura del centro del mapa
+* Un jugador "infectado" no puede subir al helicóptero, se ve afectado por los items y poderes especiales contra zombies y aparece un Z de su cadáver al morir.
+* Los jugadores pueden entrar en las casas para registrarlas (encontrar Quest items/Armas/NPCs) o para esconderse y evitar una horda que pasa (esto le hará perder un tiempo valioso), **pero nunca** se muestran los interiores simplemente se señaliza que el jugador se encuentra en su interior.
 
 * Posibles Quest Items:
   * Documentos secretos: Le rebela al jugar (HUD) donde se hayan el resto de elementos
@@ -21,9 +24,7 @@ Los jugadores pueden entrar en las casas para registrarlas (encontrar Quest item
 
 * Las Hordas actúan como fantasmas de Pac-Man bloqueando caminos y generando zombies a su paso (algunos elementos de la escena pueden manipular su conducta, como hacer explotar coches o algún tipo de bomba)
 * Los Zetas son muy peligrosos es mejor evitarlos o engañarlos
-* Al morir se reaparece en el centro (zona segura) y se pierden los Quest items que se almacenan juntos en el edificio mas cercano
-* La muerte de un jugador genera un Z
-* Cada 2 minutos entra una horda nueva por una esquina del mapa
+* Cada X minutos entra una horda nueva por una esquina del mapa
 
 * Posible mecánica de poder de gemela de clones. Deja por donde pasa una imagen espiritual de sí misma inmóvil que actúa como señuelo y dispara donde apunta el jugador (Referencia 00:25 [HOTS: Chromie](https://www.youtube.com/watch?v=_RzrY3g2e5E))
 ![](https://image.ibb.co/nycK26/chromie_fire.jpg)

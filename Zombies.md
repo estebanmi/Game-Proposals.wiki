@@ -3,6 +3,9 @@ Mezcla de [Pac-Man](https://www.youtube.com/watch?v=i_OjztdQ8iw) y [Spy vs Spy](
 
 Cuatro jugadores se enfrentan/colaboran por reunir todos los elementos (Quest items) y poder abandonar la ciudad con éxito. Para ello evitarán las hordas(inmortales) que bloquean completamente las calles cerrando el paso, los Zetas (zombies muy rápidos y peligrosos) guardando puntos estrátegicos y los incontables zombies normales.
 
+**Art References:**
+* [Wolf Among Us](https://www.youtube.com/watch?v=G05zugk1TWY&t=1121s)
+
 ## How it works?
 
 Los jugadores pueden entrar en las casas para registrarlas (encontrar Quest items/Armas/NPCs) o para esconderse y evitar una horda que pasa (esto le hará perder un tiempo valioso), **pero nunca** se muestran los interiores simplemente se señaliza que el jugador se encuentra en su interior.

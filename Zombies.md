@@ -11,7 +11,7 @@ Cuatro jugadores se enfrentan/colaboran por reunir todos los elementos (Quest it
 Los jugadores pueden entrar en las casas para registrarlas (encontrar Quest items/Armas/NPCs) o para esconderse y evitar una horda que pasa (esto le hará perder un tiempo valioso), **pero nunca** se muestran los interiores simplemente se señaliza que el jugador se encuentra en su interior.
 
 * Posibles Quest Items:
-  * Documentos secretos: El jugador puede consultarlos para saber donde se hayan el resto de elementos
+  * Documentos secretos: Le rebela al jugar (HUD) donde se hayan el resto de elementos
   * NPC Piloto: Pilota el helicóptero para escapar y es un seguidor que te ayuda disparando
   * La cura: Impide al jugador contraer el virus
   * Provisiones: Permiten al jugador curarse 

@@ -9,6 +9,9 @@ Cuatro jugadores se enfrentan/colaboran por reunir todos los elementos (Quest it
 
 ## How it works?
 
+* No hay clases, todos los jugadores empiezan con la gemela "base"
+***
+
 * Shooter cenital estilo [Alien Swarm](https://www.youtube.com/watch?v=v8Y91cbSjoM)
 * Los jugadores cuentan con armas y/o poderes para combatir a los enemigos
 * Los jugadores tienen una barra de **salud** y un estado de **infección**

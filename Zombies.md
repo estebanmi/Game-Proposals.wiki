@@ -11,9 +11,10 @@ Cuatro jugadores se enfrentan/colaboran por reunir todos los elementos (Quest it
 Los jugadores pueden entrar en las casas para registrarlas (encontrar Quest items/Armas/NPCs) o para esconderse y evitar una horda que pasa (esto le hará perder un tiempo valioso), **pero nunca** se muestran los interiores simplemente se señaliza que el jugador se encuentra en su interior.
 
 * Posibles Quest Items:
-  * Documentos secretos
-  * NPC: Piloto
-  * La cura
+  * Documentos secretos: El jugador puede consultarlos para saber donde se hayan el resto de elementos
+  * NPC Piloto: Pilota el helicóptero para escapar y es un seguidor que te ayuda disparando
+  * La cura: Impide al jugador contraer el virus
+  * Provisiones: Permiten al jugador curarse 
   * Mochila: Sin esta sólo se puede cargar con un Quest Item
 
 * Las Hordas actúan como fantasmas de Pac-Man bloqueando caminos y generando zombies a su paso (algunos elementos de la escena pueden manipular su conducta, como hacer explotar coches o algún tipo de bomba)

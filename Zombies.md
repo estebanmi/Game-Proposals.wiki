@@ -1,7 +1,7 @@
 ## Game Vision
 Mezcla de [Pac-Man](https://www.youtube.com/watch?v=i_OjztdQ8iw) y [Spy vs Spy](https://www.youtube.com/watch?v=JE_xbVU_LhM) con base de shooter.
 
-Cuatro jugadores se enfrentan/colaboran por reunir todos los elementos (Quest items) y poder abandonar la ciudad con éxito. Para ello evitarán las hordas(inmortales) que bloquean completamente las calles cerrando el paso, los Zetas (zombies muy rápidos y peligrosos) guardando puntos estrátegicos y los incontables zombies normales.
+Cuatro jugadores se enfrentan/colaboran por reunir todos los elementos (Quest items), llegar al helipuerto y abandonar la ciudad con éxito. Para ello evitarán las hordas(inmortales) que bloquean completamente las calles cerrando el paso, los Zetas (zombies muy rápidos y peligrosos) guardando puntos estrátegicos y los incontables zombies normales.
 
 **Art References:**
 * [Wolf Among Us](https://www.youtube.com/watch?v=G05zugk1TWY&t=1121s)
@@ -10,9 +10,14 @@ Cuatro jugadores se enfrentan/colaboran por reunir todos los elementos (Quest it
 
 Los jugadores pueden entrar en las casas para registrarlas (encontrar Quest items/Armas/NPCs) o para esconderse y evitar una horda que pasa (esto le hará perder un tiempo valioso), **pero nunca** se muestran los interiores simplemente se señaliza que el jugador se encuentra en su interior.
 
+* Posibles Quest Items:
+  * Documentos secretos
+  * NPC: Piloto
+  * La cura
+  * Mochila: Sin esta sólo se puede cargar con un Quest Item
+
 * Las Hordas actúan como fantasmas de Pac-Man bloqueando caminos y generando zombies a su paso (algunos elementos de la escena pueden manipular su conducta, como hacer explotar coches o algún tipo de bomba)
 * Los Zetas son muy peligrosos es mejor evitarlos o engañarlos
-* Sin la mochila solo se puede transportar un Quest item
 * Al morir se reaparece en el centro (zona segura) y se pierden los Quest items que se almacenan juntos en el edificio mas cercano
 * La muerte de un jugador genera un Z
 * Cada 2 minutos entra una horda nueva por una esquina del mapa

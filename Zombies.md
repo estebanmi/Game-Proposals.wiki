@@ -5,6 +5,7 @@ Cuatro jugadores se enfrentan/colaboran por reunir todos los elementos (Quest it
 
 **Art References:**
 * [Wolf Among Us](https://www.youtube.com/watch?v=G05zugk1TWY&t=1121s)
+* [Alien: Resurrection](https://www.youtube.com/watch?v=ke62icwXJkM)
 
 ## How it works?
 

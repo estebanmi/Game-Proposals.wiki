@@ -18,6 +18,7 @@ Cuatro jugadores se enfrentan/colaboran por reunir todos los elementos (Quest it
 * Los jugadores pueden entrar en las casas para registrarlas (encontrar Quest items/Armas/NPCs) o para esconderse de una horda (esto le hará perder un tiempo valioso), **pero nunca** se muestran los interiores simplemente se señaliza que el jugador se encuentra en su interior.
 * _Cuando un jugador registra una casa le aparece un pequeño menú estilo "tragaperras" en el que su habilidad (y una aleatoriedad controlada) le otorgará un poder/item. Este sistema está basado en [Super Mario Kart](https://www.youtube.com/watch?v=AlAmXXNz5ac&t=659s) y el "gambling" clásico permitiéndonos equilibrar la partida al vuelo beneficiando a los jugadores que vayan perdiendo (o incluso castigando con trampas/poderes)_
 ![](https://image.ibb.co/mDd4kR/zombie_Gambling.jpg)
+* _El jugador podrá hacer tantas tiradas como "monedas" haya recogido de matar zombies_
 * _El jugador no puede volver a usar un edificio hasta pasado 1 min (variable)_
 * Santuarios: Zona segura en forma de iglesia por el mapa donde puede entrar cualquier número de jugadores y refugiarse de todo peligro (recupera la salud lentamente) 
 * Alcantarillas: sirve para desplazarse de un punto a otro. Si hay más de dos el jugador aparece en un punto al azar si no tiene algún tipo de mapa o poder.

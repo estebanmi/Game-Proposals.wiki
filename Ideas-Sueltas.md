@@ -1,0 +1,1 @@
+* Ciertos enemigos te atacan cuando coges el "huevo"

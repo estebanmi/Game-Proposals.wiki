@@ -1,6 +1,6 @@
 ## Game Vision
 
-Referencias MUY IMPORTANTE!!! (videogames)
+Referencias (videogames)
 
 * [Don't Starve](https://www.youtube.com/watch?v=CYfhhXMLGnI)
 * [Limbo](https://www.youtube.com/watch?v=wUc7hQvBdNs)

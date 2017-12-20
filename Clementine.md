@@ -21,6 +21,7 @@ Referencias (art)
 ![](https://image.ibb.co/kC03cw/Toss_Light_Mech.jpg) 
 
 * Mecánica de lámparas
+
 ![](https://media.giphy.com/media/3ohc10WelQyNVRArGo/giphy.gif)
 
 * Cienpies por delante de la pantalla (borroso), al pasar sonido estridente (miedo/susto)

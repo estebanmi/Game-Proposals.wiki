@@ -14,7 +14,7 @@ Referencias (art)
 
 ## Ideas
 
-* Mecánicas de vida
+* [Life Mechanics](https://github.com/estebanmi/Proposals/wiki/Life-Mechanics)
 * Habilidades
 * Mecánicas del Entorno
 * Mecánicas de enemigos(sombras)

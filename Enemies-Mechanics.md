@@ -1,6 +1,9 @@
-## Dos momentos:
+## tres momentos de juego diferentes:
+  1. Movimiento libre por la ciudad
+  1. Resolviendo un puzzle
+  1. Boss
 
-### Movimiento Libre por la ciudad
+### 1. Movimiento Libre por la ciudad
 
 * Los enemigos aparecen cuando Clementine se adentra en la sombra e intentan atraparla
 * Son proyecciones (decals) no voluminosas
@@ -12,7 +15,7 @@
 
 * En los interiores aparecen arañas
 
-### Resolviendo un puzzle
+### 2. Resolviendo un puzzle
 
 * Entrar en contacto con las sombras supone un impacto/morir (se representa con un "bicho" que arrastra a Clementine a la sombra)
 * Posibles Puzzles:
@@ -21,7 +24,7 @@
   * Seguir la luz que dejan unos elementos sobre una cinta mecánica
   * Arrastrar o colocar elementos luminosos de forma correcta para abrir paso
 
-## Bosses
+### 3. Boss
 
 * Boss araña que indica por donde atacará pasando primero por delante de la pantalla (borroso)
 

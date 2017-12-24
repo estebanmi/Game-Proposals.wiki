@@ -1,5 +1,4 @@
-## Tres momentos de juego diferentes:
-              //a combinar o descartar    
+## Tres momentos de juego diferentes: (a combinar o descartar)    
   1. Movimiento libre por la ciudad
   1. Resolviendo un puzzle
   1. Boss

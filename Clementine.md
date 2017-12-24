@@ -27,6 +27,7 @@ Referencias (art)
 * Un comando "acción" que se ajusta al objeto y puzzle del momento (ej: estamos cerca de una caja que hay que mover, de una puerta que hay que abrir o un interruptor que activar).
 * Dejar "señuelo": El jugador deja su luz temporalmente en el sitio y se puede desplazar sin esta (Atrae a los enemigos o activa según que mecánicas de puzzle (podría tener un coste en vida))
 * Posible "ataque": Lanza una bola de luz que puede hacer volver a ella en plan boomerang cuando quiera, es su forma de defenderse (atacar) a las sombras     //posible conflicto con el propósito del juego
+
 ![](https://image.ibb.co/kC03cw/Toss_Light_Mech.jpg) 
 
 * Dejar rastro de luz: El jugador va dejando un rastro de luz al moverse y puede acorralar/detener las sombras "enemigas" (Podría aumentarse la duración/intensidad progresivamente con algún objeto coleccionable (coins)). 
@@ -41,10 +42,19 @@ Referencias (art)
 ![](https://media.giphy.com/media/3ohc10WelQyNVRArGo/giphy.gif)
 
 * Cienpies por delante de la pantalla (borroso), al pasar sonido estridente (miedo/susto)
+
 ![](https://image.ibb.co/fBDpHw/CENTIPEDE.jpg)
+
+## Mecánicas de enemigos(sombras)
+
 * Boss araña que indica por donde atacará pasando primero por delante de la pantalla (borroso)
+
 ![](https://image.ibb.co/d573FR/Spider_Boss_Attack_Mech.jpg)
+
 * Posible Boss Mantis
+
+## Elementos varios
+
 * Posible Coin del juego
 * Los pasos de la niña hacen ondas de luz como si pisara en agua.
 ![](http://makotama.c.blog.so-net.ne.jp/_images/blog/_980/makotama/BINCHOTAN200220015-a6a4c.jpg?c=a705)

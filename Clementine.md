@@ -16,7 +16,10 @@ Referencias (art)
 
 * Posible barra de luz (cordura), simboliza la vida del jugador (menos luz == paranoia++);
 * Cuando recibe daño se llevan una copia (Referencia 1:09 [Final Fantasy: La fuerza interior](https://www.youtube.com/watch?v=nUSVuPiKbcI)) y el player pierde luz (3 grados)
+*Las fuentes de luz blanca rellenan la vida del jugador (se consumen).
+
 ![](https://image.ibb.co/kUWYaR/lifeMech.jpg)
+
 * Cámaras fijas estilo [God of War](https://www.youtube.com/watch?v=TXYGd6AlAZk) o [Dante's Inferno](https://www.youtube.com/watch?v=uyW54uNhyHc)
 * Lanza una bola de luz que puede hacer volver a ella en plan boomerang cuando quiera, es su forma de defenderse (atacar) a las sombras
 ![](https://image.ibb.co/kC03cw/Toss_Light_Mech.jpg) 

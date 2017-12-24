@@ -23,6 +23,7 @@
   * Seguir un elemento luminoso móvil 
   * Seguir la luz que dejan unos elementos sobre una cinta mecánica
   * Arrastrar o colocar elementos luminosos de forma correcta para abrir paso
+  * Iluminar enemigos estáticos que bloquean el paso
 
 ### 3. Boss
 

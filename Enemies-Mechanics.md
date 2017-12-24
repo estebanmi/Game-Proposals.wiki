@@ -1,15 +1,25 @@
+## Dos momentos:
+
+### Movimiento Libre por la ciudad
+
 * Los enemigos aparecen cuando Clementine se adentra en la sombra e intentan atraparla
 * Son proyecciones (decals) no voluminosas
-* Bajan por las paredes, aparecen de la sombra de los elementos
+* Bajan por las paredes, aparecen de los elementos
 * El cienpiés gigante aparece cuando vas por las calles (en los interiores no, menos en algún pasillo)
-
 * Posible mecánica del cienpiés:
 
 ![](http://rembound.com/files/creating-a-snake-game-tutorial-with-html5/snake.png)
 
 * En los interiores aparecen arañas
 
+### Resolviendo un puzzle
 
+* Entrar en contacto con las sombras supone un impacto/morir (se representa con un "bicho" que arrastra a Clementine a la sombra)
+* Posibles Puzzles:
+  * Sortear combinación de luces que se encienden y se apagan
+  * Seguir un elemento luminoso móvil 
+  * Seguir la luz que dejan unos elementos sobre una cinta mecánica
+  * Arrastrar o colocar elementos luminosos de forma correcta para abrir paso
 
 ## Bosses
 

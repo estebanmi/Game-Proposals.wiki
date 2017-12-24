@@ -12,20 +12,11 @@ Referencias (films)
 Referencias (art)
 * [The Depth maps of Kazuki Takamatsu](https://www.yatzer.com/The-Depth-maps-of-Kazuki-Takamatsu)
 
-## Mecánicas de vida
+## Ideas
 
-
-
-## Habilidades
-
-
-
-## Mecánicas del Entorno
-
-
-
-## Mecánicas de enemigos(sombras)
-
-
-## Elementos varios
+* Mecánicas de vida
+* Habilidades
+* Mecánicas del Entorno
+* Mecánicas de enemigos(sombras)
+* Elementos varios
 

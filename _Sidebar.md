@@ -1,11 +1,11 @@
 **Games**
 
-* [Home](https://github.com/estebanmi/Proposals/wiki)
+* [Home](https://github.com/estebanmi/Proposals/wiki/Clementine)
 
 **Content**
 
-* [Pollos](https://github.com/estebanmi/Proposals/wiki/Pollos)
-* [Dark Twins](https://github.com/estebanmi/Dark-Twins/wiki)
-* [Ouija VR](https://github.com/estebanmi/Proposals/wiki/Ouija-VR)
-* [Zombies](https://github.com/estebanmi/Proposals/wiki/Zombies)
-* [Clementine](https://github.com/estebanmi/Proposals/wiki/Clementine)
+* [Life Mechanics](https://github.com/estebanmi/Proposals/wiki/Life-Mechanics)
+* [Clementine Skills](https://github.com/estebanmi/Proposals/wiki/Clementine-Skills)
+* [Enviroment Mechanics](https://github.com/estebanmi/Proposals/wiki/Enviroment-Mechanics)
+* [Enemies Mechanics (Shadows)](https://github.com/estebanmi/Proposals/wiki/Enemies-Mechanics)
+* [Other Elements](https://github.com/estebanmi/Proposals/wiki/Elements)

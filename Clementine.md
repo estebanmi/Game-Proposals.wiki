@@ -31,9 +31,9 @@ Referencias (art)
 * Dejar rastro de luz: El jugador va dejando un rastro de luz al moverse y puede acorralar/detener las sombras "enemigas" (Podría aumentarse la duración/intensidad progresivamente con algún objeto coleccionable (coins)). 
 ![](http://rembound.com/files/creating-a-snake-game-tutorial-with-html5/snake.png)
 
-* Cámaras fijas estilo [God of War](https://www.youtube.com/watch?v=TXYGd6AlAZk) o [Dante's Inferno](https://www.youtube.com/watch?v=uyW54uNhyHc)
-
 ## Mecánicas del Entorno
+
+* Cámaras fijas estilo [God of War](https://www.youtube.com/watch?v=TXYGd6AlAZk) o [Dante's Inferno](https://www.youtube.com/watch?v=uyW54uNhyHc)
 
 * Mecánica de lámparas
 

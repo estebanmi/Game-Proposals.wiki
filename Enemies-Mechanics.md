@@ -8,7 +8,7 @@
 * Los enemigos aparecen cuando Clementine se adentra en la sombra e intentan atraparla
 * Son proyecciones (decals) no voluminosas
 * Bajan por las paredes, aparecen de los elementos
-* El cienpiés gigante aparece cuando vas por las calles (en los interiores no, menos en algún pasillo)
+* El cienpiés gigante solo aparece cuando vas por las calles (menos en algún pasillo)
 * Posible mecánica del cienpiés:
 
 ![](http://rembound.com/files/creating-a-snake-game-tutorial-with-html5/snake.png)

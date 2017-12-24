@@ -1,4 +1,9 @@
 * Posible Coin del juego
+  * Rellenar vida
+  * Indicar al jugador que tiene 1 de tantas para incitar la exploración y rejugabilidad
+  * Funciona como bomba cuando te sientes acorralado (ref: Pac-Man)
+  * Funciona como elemento narrativo para contar la historia más a fondo o partes de ella
+
 
 ![](http://makotama.c.blog.so-net.ne.jp/_images/blog/_980/makotama/BINCHOTAN200220015-a6a4c.jpg?c=a705)
 

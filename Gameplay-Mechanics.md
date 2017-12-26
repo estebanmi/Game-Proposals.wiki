@@ -3,6 +3,8 @@
   1. Resolviendo un puzzle
   1. Boss
 
+
+
 ### 1. Movimiento Libre por la ciudad
 
 * Los enemigos aparecen cuando Clementine se adentra en la sombra e intentan atraparla
@@ -14,6 +16,8 @@
      ![](http://rembound.com/files/creating-a-snake-game-tutorial-with-html5/snake.png)
 
 * En los interiores aparecen arañas
+
+
 
 ### 2. Resolviendo un puzzle
 
@@ -30,6 +34,8 @@
 
   * Arrastrar o colocar elementos luminosos de forma correcta para abrir paso
   * Iluminar enemigos estáticos que bloquean el paso
+
+
 
 ### 3. Boss
 

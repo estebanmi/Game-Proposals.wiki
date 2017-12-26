@@ -11,7 +11,7 @@
 * El cienpiés gigante solo aparece cuando vas por las calles (menos en algún pasillo)
 * Posible mecánica del cienpiés:
 
-   ![](http://rembound.com/files/creating-a-snake-game-tutorial-with-html5/snake.png)
+     ![](http://rembound.com/files/creating-a-snake-game-tutorial-with-html5/snake.png)
 
 * En los interiores aparecen arañas
 

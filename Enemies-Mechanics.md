@@ -20,6 +20,9 @@
 * Entrar en contacto con las sombras supone un impacto/morir (se representa con un "bicho" que arrastra a Clementine a la sombra)
 * Posibles Puzzles:
   * Sortear combinación de luces que se encienden y se apagan
+
+   ![](https://media.giphy.com/media/3ohc10WelQyNVRArGo/giphy.gif)
+
   * Seguir un elemento luminoso móvil 
   * Seguir la luz que dejan unos elementos sobre una cinta mecánica
 

@@ -4,6 +4,8 @@
   1. Boss
 
 
+***
+
 
 ### 1. Movimiento Libre por la ciudad
 
@@ -17,6 +19,8 @@
 
 * En los interiores aparecen arañas
 
+
+***
 
 
 ### 2. Resolviendo un puzzle
@@ -35,6 +39,8 @@
   * Arrastrar o colocar elementos luminosos de forma correcta para abrir paso
   * Iluminar enemigos estáticos que bloquean el paso
 
+
+***
 
 
 ### 3. Boss

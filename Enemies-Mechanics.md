@@ -11,7 +11,7 @@
 * El cienpiés gigante solo aparece cuando vas por las calles (menos en algún pasillo)
 * Posible mecánica del cienpiés:
 
-![](http://rembound.com/files/creating-a-snake-game-tutorial-with-html5/snake.png)
+   ![](http://rembound.com/files/creating-a-snake-game-tutorial-with-html5/snake.png)
 
 * En los interiores aparecen arañas
 
@@ -23,7 +23,7 @@
   * Seguir un elemento luminoso móvil 
   * Seguir la luz que dejan unos elementos sobre una cinta mecánica
 
-  ![](https://preview.ibb.co/hOmFsG/Cinta_Mech.jpg)
+   ![](https://preview.ibb.co/hOmFsG/Cinta_Mech.jpg)
 
   * Arrastrar o colocar elementos luminosos de forma correcta para abrir paso
   * Iluminar enemigos estáticos que bloquean el paso
@@ -32,6 +32,6 @@
 
 * Boss araña que indica por donde atacará pasando primero por delante de la pantalla (borroso)
 
-![](https://image.ibb.co/d573FR/Spider_Boss_Attack_Mech.jpg)
+   ![](https://image.ibb.co/d573FR/Spider_Boss_Attack_Mech.jpg)
 
 * Posible Boss Mantis

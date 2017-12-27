@@ -41,7 +41,7 @@
   * Iluminar enemigos estáticos que bloquean el paso
   * Derribar cajas o abrir huecos para que entre la luz
 
-![](https://image.ibb.co/kCKdwb/pile_Boxes.jpg)
+   ![](https://image.ibb.co/kCKdwb/pile_Boxes.jpg)
 
 
 ***

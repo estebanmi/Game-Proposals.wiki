@@ -12,6 +12,7 @@
 ***
 
 
+
 * Gotas de luz que siguen a Clementine, y les puede ordenar estar quietas y usarlas como punto de luz (para resolver puzzles o bloquear "ataques"). Se podrían consumir al dejarlas o recoger (volviéndolas a buscar o llamandolas)
 
 

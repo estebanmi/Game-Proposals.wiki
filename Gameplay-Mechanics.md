@@ -38,6 +38,7 @@
 
   * Arrastrar o colocar elementos luminosos de forma correcta para abrir paso
   * Iluminar enemigos estáticos que bloquean el paso
+  * Derribar cajas o abrir huecos para que entre la luz
 
 
 ***

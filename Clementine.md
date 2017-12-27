@@ -20,3 +20,7 @@ Referencias (films)
 
 Referencias (art)
 * [The Depth maps of Kazuki Takamatsu](https://www.yatzer.com/The-Depth-maps-of-Kazuki-Takamatsu)
+
+Other
+
+![](https://lh4.ggpht.com/EB13-sJ39c77hdPktD1RCLhNp4AdULnmP5h967myzS0l7PHG5ZgqiSt-nejl8dDWm2ud=h900)

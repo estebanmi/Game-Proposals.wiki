@@ -18,6 +18,7 @@
      ![](http://rembound.com/files/creating-a-snake-game-tutorial-with-html5/snake.png)
 
 * En los interiores aparecen arañas
+* Las sombras se comen sus pasos siguiendo su rastro
 
 
 ***

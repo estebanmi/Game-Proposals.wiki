@@ -5,4 +5,7 @@
 ![](https://image.ibb.co/kC03cw/Toss_Light_Mech.jpg) 
 
 * Dejar rastro de luz: El jugador va dejando un rastro de luz al moverse y puede acorralar/detener las sombras "enemigas" (Podría aumentarse la duración/intensidad progresivamente con algún objeto coleccionable (coins)). 
+
+![](https://preview.ibb.co/eEQe2G/light_Trail.jpg)
+
 ![](http://rembound.com/files/creating-a-snake-game-tutorial-with-html5/snake.png)

@@ -22,6 +22,4 @@
    Clementine se acerca y la gota de luz la sigue en cualquier momento puede usar el boton de acción cerca de la gota para 
 hacer que se quede quieta.
 
-![](https://www.comunidadumbria.com/imgs/fotos/14073.jpg)
-
 * Los pasos de la niña hacen ondas de luz como si pisara en agua.

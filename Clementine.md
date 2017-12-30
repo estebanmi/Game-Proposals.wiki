@@ -6,6 +6,7 @@
 * [Enviroment Mechanics](https://github.com/estebanmi/Proposals/wiki/Enviroment-Mechanics)
 * [Enemies Mechanics (Shadows)](https://github.com/estebanmi/Proposals/wiki/Enemies-Mechanics)
 * [Other Elements](https://github.com/estebanmi/Proposals/wiki/Elements)
+* [Clementine 2.5d](https://github.com/estebanmi/Proposals/wiki/Clementine-2.5d)
 
 ## Game Vision
 

@@ -17,7 +17,7 @@
 
 ![](https://image.ibb.co/jCLirw/s1.jpg)
 
-![](https://preview.ibb.co/i48a4G/s2.jpg)
+![](https://image.ibb.co/kWjtrw/s2.jpg)
 
 
 

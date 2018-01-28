@@ -16,19 +16,17 @@ Para jugadores muertos a media partida:
 
 ***
 
-## Sugerencia: Ad Bomb (Bomba de publicidad)
+## Sugerencia: Pisotón (Habilidad de Boss)
 
-El jugador activa de forma involuntaria una trampa que abre varias ventanas (pop ups) que le estorban la visión (en plan granada cegadora) y se vé obligado a cerrarlas rápidamente.
+El jugador "Boss" salta y cae con fuerza en el suelo, cualquier jugador corredor que no esté en el aire (saltando) recibe daño y queda aturdido.
 
 **Cómo funciona?**
 
-El jugador tiene que pulsar el botón correspondiente para cerrar las ventanas.
+* El jugador "Boss" pulsa la habilidad pisotón y salta en el aire hasta caer. Puede pulsar otra vez durante el salto para caer antes. 
+* Los jugadores que no estén en el aire(saltando) cuando el "boss" toca el suelo reciben daño moderado y quedan paralizados medio segundo.
 
-![](https://media.giphy.com/media/26DMZmcrp3DcCWp1e/giphy.gif)
+![](https://media.giphy.com/media/26DNhiXtzwSHGtagw/giphy.gif)
 
-En casa de error el pop up actual vibra, se dispara un sonido de error y el jugador no puede pulsar otro botón hasta pasado 1 seg.
-
-![](https://media.giphy.com/media/26DNgukcA7tmLqK0E/giphy.gif)
 
 
 

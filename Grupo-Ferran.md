@@ -24,6 +24,15 @@
 
 ## Sugerencia: Ad Bomb (Bomba de publicidad)
 
+El jugador activa de forma involuntaria una trampa que abre varias ventanas (pop ups) que le estorban la visión (en plan granada cegadora) y se vé obligado a cerrarlas rápidamente.
+
+**Cómo funciona?**
+
+![](https://media.giphy.com/media/26DMZmcrp3DcCWp1e/giphy.gif)
+
+
+
+
 
 
 

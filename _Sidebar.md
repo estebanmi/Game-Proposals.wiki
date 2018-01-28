@@ -4,6 +4,6 @@
 
 **Content**
 
-* [Grupo Ferran](https://github.com/estebanmi/Proposals/wiki/Grupo-Ferran)
+* [Island Show](https://github.com/estebanmi/Proposals/wiki/Grupo-Ferran)
 *
 *

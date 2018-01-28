@@ -1,4 +1,4 @@
-## Referencia
+## Referencias
 
 Para indicar por dónde vienen los obstáculos:
 

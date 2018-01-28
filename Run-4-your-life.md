@@ -25,7 +25,7 @@ El jugador "Boss" salta y cae con fuerza en el suelo, cualquier jugador corredor
 * El jugador "Boss" pulsa la habilidad pisotón y salta en el aire hasta caer. Puede pulsar otra vez durante el salto para caer antes. 
 * Los jugadores que no estén en el aire(saltando) cuando el "boss" toca el suelo reciben daño moderado y quedan paralizados medio segundo.
 
-![](https://media.giphy.com/media/26DNhiXtzwSHGtagw/giphy.gif)
+![](https://media.giphy.com/media/l4pT0HmGRlhANvu0M/giphy.gif)
 
 
 

@@ -1,0 +1,23 @@
+## Referencia
+
+* [Smash TV (1990)](https://www.youtube.com/watch?v=TOPsBSwDnsM)
+
+## Porqué? 
+* Se trata el entorno como un **plató**: 
+   * Sé ven las cámaras, las grúas, los andamios con los focos
+   * Entre pantallas se dejan ver los equipos que controlan la emisión
+   * Hay paneles que indican al público cuando aplaudir
+* Los objetos **coleccionables** son: 
+    * **Dinero:** Billetes,lingotes,bolsas...
+    * **Regalos:** En la puntuación del HUD durante un segundo aparece qué es el regalo (una moto, un viaje, un PC de gaming)
+* **Puntuación:** Todo suma al final de la partida en dinero que gana el concursante.
+* El **presentador** interviene con frases cortas (advertencias para el jugador o pistas) durante el juego.
+
+![](https://image.ibb.co/nPE4yb/s3.jpg)
+
+![](https://image.ibb.co/jCLirw/s1.jpg)
+
+![](https://preview.ibb.co/i48a4G/s2.jpg)
+
+
+

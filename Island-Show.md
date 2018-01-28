@@ -32,7 +32,7 @@ El jugador tiene que pulsar el botón correspondiente para cerrar las ventanas.
 
 ![](https://media.giphy.com/media/26DMZmcrp3DcCWp1e/giphy.gif)
 
-En casa de error el pop up actual vibra, se dispara un sonido de error y el jugador no puede pulsar otro botón hasta pasado 1 seg.
+En caso de error el pop up actual vibra, se dispara un sonido de error y el jugador no puede pulsar otro botón hasta pasado 1 seg.
 
 ![](https://media.giphy.com/media/26DNgukcA7tmLqK0E/giphy.gif)
 

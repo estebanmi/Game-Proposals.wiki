@@ -4,7 +4,7 @@
 
 ## Porqué? 
 * Se trata el entorno como un **plató**: 
-   * Sé ven las cámaras, las grúas, los andamios con los focos
+   * Sé ven las cámaras, las grúas, los andamios con los focos...
    * Entre pantallas se dejan ver los equipos que controlan la emisión
    * Hay paneles que indican al público cuando aplaudir
 * Los objetos **coleccionables** son: 

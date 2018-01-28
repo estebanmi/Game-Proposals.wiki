@@ -9,6 +9,9 @@ Para mecánicas/transiciones/controles:
 
 * [Mario Party 5 (2003)](https://www.youtube.com/watch?v=7S6Reo4Xuns): Todos los minijuegos 1 vs 3. Ver también el resto de Mario Party's. Ver transiciones entre menú y gameplay y ver pantalla de resultado final. Todo muy rápido y conciso. Para que pueda jugar cualquier tipo de player y contribuir a la "fiesta" usa controles simples (un botón o dos)
 * [Crawl (2014)](https://www.youtube.com/watch?v=lZRcW2voIA4): Para intercambios entre estar subido en el robot o correr por tu vida y varias mecánicas
+
+Para jugadores muertos a media partida:
+
 * [F-Zero X, 2004 (min 3:40)](https://www.youtube.com/watch?v=qxSqqXFkXSA): Para no tener sin jugar a un jugador muerto, éste juega a un minijuego de azar desde donde influye en la partida (En R4YL podría resucitar, favorecer o perjudicar tanto a los corredores como al robot gigante)
 
 

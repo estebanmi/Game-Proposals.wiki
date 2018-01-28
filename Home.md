@@ -5,3 +5,9 @@
 * [Ouija VR](https://github.com/estebanmi/Proposals/wiki/Ouija-VR)
 * [Zombies](https://github.com/estebanmi/Proposals/wiki/Zombies)
 * [Clementine](https://github.com/estebanmi/Proposals/wiki/Clementine)
+
+## Propuestas para los otros grupos:
+* [Grupo Ferran](https://github.com/estebanmi/Proposals/wiki/Grupo-Ferran)
+*
+*
+*

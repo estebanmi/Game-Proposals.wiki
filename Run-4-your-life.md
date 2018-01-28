@@ -14,26 +14,6 @@ Para jugadores muertos a media partida:
 
 * [F-Zero X, 2004 (min 3:40)](https://www.youtube.com/watch?v=qxSqqXFkXSA): Para no tener sin jugar a un jugador muerto, éste juega a un minijuego de azar desde donde influye en la partida (En R4YL podría resucitar, favorecer o perjudicar tanto a los corredores como al robot gigante)
 
-
-
-## Porqué? 
-* Se trata el entorno como un **plató**: 
-   * Sé ven las cámaras, las grúas, los andamios con los focos
-   * Entre pantallas se dejan ver los equipos que controlan la emisión
-   * Hay paneles que indican al público cuando aplaudir
-* Los objetos **coleccionables** son: 
-    * **Dinero:** Billetes,lingotes,bolsas...
-    * **Regalos:** En la puntuación del HUD durante un segundo aparece qué es el regalo (una moto, un viaje, un PC de gaming)
-* **Puntuación:** Todo suma al final de la partida en dinero que gana el concursante.
-* El **presentador** interviene con frases cortas (advertencias para el jugador o pistas) durante el juego.
-
-![](https://image.ibb.co/nPE4yb/s3.jpg)
-
-![](https://image.ibb.co/jCLirw/s1.jpg)
-
-![](https://image.ibb.co/kWjtrw/s2.jpg)
-
-
 ***
 
 ## Sugerencia: Ad Bomb (Bomba de publicidad)

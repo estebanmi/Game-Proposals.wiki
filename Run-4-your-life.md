@@ -4,6 +4,7 @@ Para indicar por dónde vienen los obstáculos:
 
 * [Castle Crushers, 2006 (min 6:40)](https://www.youtube.com/watch?v=QqtPAjOg2oU): Se ve la luz antes cuando viene una puerta.
 * [Battletoads, 1991 (min 9:10)](https://www.youtube.com/watch?v=UY_DA7Uj9JA): Los obstáculos parpadean antes de salir (Un poder del monstruo podría ser eliminar esta ayuda)
+* [Mario Party 5 (2003)](https://www.youtube.com/watch?v=7S6Reo4Xuns): Todos los minijuegos 1 vs 3. Ver también el resto de Mario Party's
 
 ## Porqué? 
 * Se trata el entorno como un **plató**: 

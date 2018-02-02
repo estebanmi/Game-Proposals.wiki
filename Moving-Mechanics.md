@@ -4,6 +4,7 @@ Height: the height of the player character
 * Running speed: same as above, but faster
 
 
+
 * Combinar momentos lentos con momentos rápidos (interesting pacing)
 
 

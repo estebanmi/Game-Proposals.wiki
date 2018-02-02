@@ -6,5 +6,6 @@ Height: the height of the player character
 ***
 
 * Combinar momentos lentos con momentos rápidos (interesting pacing)
+* The Art of Doing Nothing > estar quieto sea hacer algo
 
 

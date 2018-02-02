@@ -3,6 +3,7 @@ Height: the height of the player character
 * Walking speed: how far the player travels per second or unit of time
 * Running speed: same as above, but faster
 * Contextual jump: an “ automatic ” jump that happens when the player approaches a pre - tagged area such as a ledge. 
+Hoists and teeters are two very useful tools for players to help them get around and avoid dying. The hoist allows the player to reach a height slightly higher than their jump allows. The teeter acts as a warning to the player that they are too close to an edge and may fall. 
 
 ***
 

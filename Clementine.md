@@ -8,6 +8,7 @@
 * [Other Elements](https://github.com/estebanmi/Proposals/wiki/Elements)
 * [Clementine 2.5d](https://github.com/estebanmi/Proposals/wiki/Clementine-2.5d)
 * [Level 1 sample](https://github.com/estebanmi/Proposals/wiki/Level-1-sample)
+* [Moving mechanics](https://github.com/estebanmi/Proposals/wiki/Moving-Mechanics)
 
 ## Game Vision
 

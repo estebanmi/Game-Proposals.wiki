@@ -1,3 +1,8 @@
+## Controls
+
+![](https://image.ibb.co/f9ivRH/Xbox_360_Pad_Clemen.png)
+
+
 Height: the height of the player character
 * Width of passage: usually wider than the player character
 * Walking speed: how far the player travels per second or unit of time
@@ -9,5 +14,7 @@ Hoists and teeters are two very useful tools for players to help them get around
 
 * Combinar momentos lentos con momentos rápidos (interesting pacing)
 * The Art of Doing Nothing > estar quieto sea hacer algo / narrativa / **FRIO** ,estremecerse, temblar, vao
+
+
 
 

@@ -19,6 +19,8 @@ Character Actions:
 * Dash: Only while Jump / Only to reach hidden zones or shortcuts / Dash 2m (1 sec cooldown) 
 * Activate Trigger: Clementine uses her inner force to activate some kind of trigger (buttons, break ropes or chains...) 
 
+![](https://media.giphy.com/media/l0NgQIubZ4T6eJFwA/giphy.gif)
+
 
 Aesthetics:
 * Idle: The spirit world is cold, Clementine shrinks and trembles a little

@@ -2,6 +2,29 @@
 
 ![](https://image.ibb.co/f9ivRH/Xbox_360_Pad_Clemen.png)
 
+Character Atributes:
+* Height: 1m
+* Width of passage: 0,8m
+* Walking speed: 1 m/s
+* Running speed: 2 m/s
+
+Character Actions:
+* Grab: Works in some objects to solve puzzles
+* Hit: Hit some objects (like a pile of boxes)
+* Climb: Climbs a little high to reach an upper zone
+* Jump: Jumps from an edge to reach a lower zone (gliding)
+* Activate Trigger: Clementine uses her inner force to activate some kind of trigger (buttons, break ropes or chains...) 
+
+
+
+
+
+
+
+* Contextual jump: an “ automatic ” jump that happens when the player approaches a pre - tagged area such as a ledge. 
+Hoists and teeters are two very useful tools for players to help them get around and avoid dying. The hoist allows the player to reach a height slightly higher than their jump allows. The teeter acts as a warning to the player that they are too close to an edge and may fall. 
+
+
 
 Height: the height of the player character
 * Width of passage: usually wider than the player character

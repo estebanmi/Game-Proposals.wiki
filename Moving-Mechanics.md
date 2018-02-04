@@ -10,6 +10,7 @@ Character Atributes:
 * Max Falling speed: 5 m/s 
 * Clementine's gravity: 5 * (sec * sec)
 
+
 Character Actions:
 * Grab: Works in some objects to solve puzzles
 * Hit: Hit some objects (like a pile of boxes)
@@ -18,6 +19,8 @@ Character Actions:
 * Dash: Only while Jump / Only to reach hidden zones or shortcuts / Dash 2m (1 sec cooldown) 
 * Activate Trigger: Clementine uses her inner force to activate some kind of trigger (buttons, break ropes or chains...) 
 
+
+Aesthetics:
 
 
 

@@ -7,6 +7,8 @@ La entrada al nivel es la misma salida. El nivel se gira (la dirección y los gr
 
 Para accionar el botón que gira el nivel (o botones con más peso para volver a girar) el jugador tiene que conseguir tantos kikos (monedas) como requiera dicho botón. El pollito engorda con la ingesta de kikos reduciendo sus capacidad de aleteo para incrementar la dificultad exponencialmente (se pierde la ayuda a medida que se avanza el nivel).
 
+Alternativa: Tienen que llegar un número determinado de pollitos, cuentan tanto el jugador como las "repeticiones", si entre todos aun no llega el jugador puede encarnar otro pollito y volver a resolver el nivel para ser mas pollitos en la báscula.
+
 El pollito tiene salto y con el mismo botón aletea para mantenerse más tiempo en el aire ([Mario mapache](https://www.youtube.com/watch?v=j7ovvGmV7Wg) de Super Mario 3).
 
 Los pollitos IA (grabaciones de otros jugadores) son más oscuros (para diferenciar) y se pausan en el botón hasta que el jugador lo alcanza para que no haya problemas de verticalidad entre jugador y repeticiones. 

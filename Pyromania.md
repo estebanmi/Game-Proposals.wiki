@@ -11,7 +11,8 @@ Después de gastar todos sus movimientos, se recompensa al jugador con "la caíd
 
 ![](https://image.ibb.co/c3bMHy/map1.jpg)
 
-![](https://image.ibb.co/m87NPd/map.jpg)
+![](https://image.ibb.co/d0eVAJ/MapA.jpg)
+![](https://image.ibb.co/eDMGjd/MapB.jpg)
 
 ### Principales mecánicas:
 * **Antorchas:** El jugador recoge antorchas de las paredes para iluminar su camino, una vez cogida se empiezan a consumir en el tiempo, con las antorchas se pueden realizar varias acciones, una de ellas usarla a forma de bengala para distraer a la momia.

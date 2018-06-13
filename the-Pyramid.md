@@ -36,7 +36,7 @@ La pirámide esta llena de puzles y trampas. También habría una momia (único 
 * Algún artista de otro grupo interesado en hacer la momia, dado el protagonismo que tiene en el proyecto
 
 ### Cons:
-* **Escultura digital **
+* **Escultura digital**
 * **Animaciones de manos** en 1a persona (Aunque no es necesario para hacerlo funcionar)
 * **Animaciones de momia** importantes (Aunque se podrían evitar las animaciones de muerte con un fundido a negro. ref: [Slenderman (end of video)](https://www.youtube.com/watch?v=-aOIarxh3Y4))
 * **Diseño complejo** (todo un reto hacer el gameplay y el mapa interesantes)

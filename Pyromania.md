@@ -33,6 +33,7 @@ El jugador quema:
 * **Bombero:** Tiene un contador encima, se mueve al moverse el jugador, apaga las llamas a su alrededor (por especificar)
 * **Dinamita:** Explota y destruye los objetos colindantes, y apaga el fuego colindante (podrían hacerse dos caminos de gasolina, uno para romper un paso y el otro para que avance después)
 
+### NOTA: Se podría plantear el juego en tiempo real, como juego 3d desde una vista algo elevada con mecánicas a tiempo real, como lluvia , ríos , y demás objetos en movimiento. Incluso la opción de mover rocas y otros objetos para no quemar todo o dirigir el fuego.
 
 
 ***
@@ -41,7 +42,6 @@ El jugador quema:
 ### Pros:
 * Proyecto muy contenido
 * Idea muy ampliable
-* Se podría adaptar a tiempo real
 * Mapa modular (mucho material reutilizable)
 * Arte abordable
 * Posibilidad de hacer muchos mapas

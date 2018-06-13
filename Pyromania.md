@@ -11,8 +11,18 @@ Después de gastar todos sus movimientos, se recompensa al jugador con "la caíd
 
 ![](https://image.ibb.co/c3bMHy/map1.jpg)
 
+### Ejemplo:
+
+El jugador dispone de 8 movimientos para quemar el coche y todo lo que pueda, llega al coche con 5 movimientos
 ![](https://image.ibb.co/d0eVAJ/MapA.jpg)
+
+El jugador camina por la maleza (que no gasta gasolina) y termina
 ![](https://image.ibb.co/eDMGjd/MapB.jpg)
+
+El jugador quema:
+* 1 x Car
+* 1 x Tree
+* 3 x Grass
 
 ### Principales mecánicas:
 * **Antorchas:** El jugador recoge antorchas de las paredes para iluminar su camino, una vez cogida se empiezan a consumir en el tiempo, con las antorchas se pueden realizar varias acciones, una de ellas usarla a forma de bengala para distraer a la momia.

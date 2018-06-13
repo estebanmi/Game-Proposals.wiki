@@ -5,6 +5,7 @@
 * [Ouija VR](https://github.com/estebanmi/Proposals/wiki/Ouija-VR)
 * [Zombies](https://github.com/estebanmi/Proposals/wiki/Zombies)
 * [Clementine](https://github.com/estebanmi/Proposals/wiki/Clementine)
+* [The Pyramid](https://github.com/estebanmi/Proposals/wiki/the-Pyramid)
 
 ## Propuestas para los otros grupos:
 * [Island Show](https://github.com/estebanmi/Proposals/wiki/Island-Show)

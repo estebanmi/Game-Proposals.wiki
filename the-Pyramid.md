@@ -17,7 +17,11 @@ La pirámide esta llena de puzles y trampas. También habría una momia (único 
 
 ![](http://www.ancient-origins.net/sites/default/files/field/image/mummy-wrapped-in-linen.jpg)
 
+* **Investigar:** Cerca de una pared u objeto, el jugador mantiene un botón (y podrá desplazarse lentamente en el caso de la pared) para investigar, el mando vibrará si hay algo que hacer. Sirve para descubrir trampas o pasadizos secretos. La cosa es gestionar el tiempo de luz que te dan las antorchas con el tiempo que usas para investigar (la acción de investigar podría consumir parte de la antorcha)
+
 * **Puzles/Trampas:** En el mapa hay trampas que el jugador deberá sortear para seguir avanzando. Algunas de estas trampas podrían activarse por cruzar corriendo por cierto suelo, por cruzar de pie por cierto suelo, por tocar rayos de luz... Está por concretar. ref: [UE4 trap samples](https://www.youtube.com/watch?v=l79bcdWBZ1s)
 
 * **Gran puerta:** Fácilmente distinguibles, estas puertas se cierran nada más cruzar el jugador, sirven para indicar que se enfrenta a una zona nueva o para librarse de la momia (temporalmente). Su función es dar al jugador un momento de seguridad. 
+
+
 

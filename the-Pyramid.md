@@ -10,6 +10,8 @@ La pirámide esta llena de puzles y trampas. También habría una momia (único 
 ### Principales mecánicas:
 * **Antorchas:** El jugador recoge antorchas de las paredes para iluminar su camino, una vez cogida se empiezan a consumir en el tiempo, con las antorchas se pueden realizar varias acciones, una de ellas usarla a forma de bengala para distraer a la momia.
 * **Sarcófagos:** El jugador puede registrar sarcófagos y usarlos de varias maneras, una de ellas ocultarse dentro.
+
 ![](https://images-na.ssl-images-amazon.com/images/I/51tyV49lC0L.jpg)
+
 * **Momia:** Ente que patrulla y persigue al jugador. Si te atrapa te mata (ref: [Alien Isolation deaths](https://www.youtube.com/watch?v=6XIhMBAYfBU))
 ![](http://www.ancient-origins.net/sites/default/files/field/image/mummy-wrapped-in-linen.jpg)

@@ -5,6 +5,8 @@
 El jugador despierta dentro de un sarcófago en el interior de una pirámide y su objetivo es escapar al exterior.
 La pirámide esta llena de puzles y trampas. También habría una momia (único personaje del juego) que te persigue y debes evitar.
 
+![](http://www.hotelroomsearch.net/im/hotels/fr/la-pyramide-6.jpg)
+
 ### Principales mecánicas:
 * **Antorchas:** El jugador recoge antorchas de las paredes para iluminar su camino, una vez cogida se empiezan a consumir en el tiempo, con las antorchas se pueden realizar varias acciones, una de ellas usarla a forma de bengala para distraer a la momia.
 * **Sarcófagos:** El jugador puede registrar sarcófagos y usarlos de varias maneras, una de ellas ocultarse dentro.

@@ -39,16 +39,14 @@ El jugador quema:
 
 
 ### Pros:
-* Proyecto muy contenido a nivel funcional (Paredes, puerta, momia, antorchas, sarcofagos y trampas, nada más)
-* Jugador en **1a persona**, no hay que hacer el personaje (como mucho sus manos)
-* **Mapa modular**, se necesitaría una cantidad muy pequeña de assets modulares que se podrían repetir fácilmente dado que es una pirámide y que está a oscuras
-* **Calidad hiper realista** de modelos y mapas (4k + Substance), ya que solo hay un personaje (momia) y se repiten con frecuencia los assets
-* Posibilidad de usar **Unreal Engine 4**, ningún grupo lo usa y buena base de 1a persona para empezar
-* Algún artista de otro grupo interesado en hacer la momia, dado el protagonismo que tiene en el proyecto
+* Proyecto muy contenido
+* Idea muy ampliable
+* Se podría adaptar a tiempo real
+* Mapa modular (mucho material reutilizable)
+* Arte abordable
+* Posibilidad de hacer muchos mapas
+* Original
 
 ### Cons:
-* **Escultura digital **
-* **Animaciones de manos** en 1a persona (Aunque no es necesario para hacerlo funcionar)
-* **Animaciones de momia** importantes (Aunque se podrían evitar las animaciones de muerte con un fundido a negro. ref: [Slenderman (end of video)](https://www.youtube.com/watch?v=-aOIarxh3Y4))
 * **Diseño complejo** (todo un reto hacer el gameplay y el mapa interesantes)
-* **Sonido**, juega un papel clave (Aunque tenemos a un músico buenísimo y motivado)
+* **Demasiado simple?**

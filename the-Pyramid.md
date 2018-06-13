@@ -1,3 +1,6 @@
 * Tipo: Survival horror en 1a persona (tipo linterna)
-* Referencias: [Slenderman](https://www.youtube.com/watch?v=5qeOtbYnPmI), [Amnesia](https://www.youtube.com/watch?v=M627-obxNzg)
+* Referencias: [Slenderman](https://www.youtube.com/watch?v=5qeOtbYnPmI), [Alien Isolation](https://www.youtube.com/watch?v=C_7AZSzW568), [Amnesia](https://www.youtube.com/watch?v=M627-obxNzg)
 
+### Idea:
+El jugador despierta dentro de un sarcófago en el interior de una pirámide y su objetivo es escapar al exterior.
+La pirámide esta llena de puzles y trampas. También habría una momia (único personaje del juego) que te persigue y debes evitar.

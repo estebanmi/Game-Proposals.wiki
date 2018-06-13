@@ -9,6 +9,7 @@ Empieza cada puzzle situado en un lugar preparado de un mapa en rejilla, se le c
 
 Después de gastar todos sus movimientos, se recompensa al jugador con "la caída del dominó" y ver como arde todo y saltan puntos y bonus por pantalla 
 
+![](https://image.ibb.co/c3bMHy/map1.jpg)
 
 ![](https://image.ibb.co/m87NPd/map.jpg)
 

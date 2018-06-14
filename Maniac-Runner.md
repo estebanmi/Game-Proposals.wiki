@@ -4,6 +4,8 @@
 ### Idea:
 El jugador controla un loco en un manicomio con el objetivo de escapar. Por el escenario hay repartidas varias pastillas para controlar la locura. El nivel de locura aumenta con el tiempo haciendo que el jugador pase por diferentes fases, durante las cuales el juego se altera. Al principio el jugador juega de forma "normal" sin casi enemigos y a medida que avanza en las fases, la velocidad del personaje aumenta y algunos personajes u objetos del mapa se vuelven peligrosos o más peligrosos. 
 
+![](https://image.ibb.co/gqke5J/maniac.jpg)
+
 Posibles fases(velocidad):
 
 * Fase 1: Calma (x1)
@@ -21,8 +23,9 @@ Posibles enemigos(fase1/fase2/fase3/fase4):
 * **Gato** (inofensivo/huye/huye/tigre)
 * **Camilla** (inofensivo/inofensivo/cama elástica/cama elástica)
 
-
 **Es interesante que algunos objetos tengan menos de 4 estados o que no existan hasta alcanzar cierta fase o que sean beneficios con más nivel de locura**
+
+![](https://image.ibb.co/mUnFed/enemies.jpg)
 
 Lo interesante del juego sería ofrecer un speedrun en el que el jugador decide cuánto arriesgar (comiendo o no pastillas) para aumentar su velocidad y peligros del mapa. Si quiere superarse tendrá que arriesgar cada vez más. 
 
@@ -40,6 +43,7 @@ Sería dinámica. Varias pistas correrian a la vez mezclándose al avanzar fases
 
 ***
 
+![](https://image.ibb.co/jZXgKd/pollo.jpg)
 
 ### Pros:
 * Original

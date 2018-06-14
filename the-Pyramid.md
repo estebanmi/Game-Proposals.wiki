@@ -22,6 +22,7 @@ La pirámide esta llena de puzles y trampas. También habría una momia (único 
 * **Puzles/Trampas:** En el mapa hay trampas que el jugador deberá sortear para seguir avanzando. Algunas de estas trampas podrían activarse por cruzar corriendo por cierto suelo, por cruzar de pie por cierto suelo, por tocar rayos de luz... Está por concretar. ref: [UE4 trap samples](https://www.youtube.com/watch?v=l79bcdWBZ1s)
 
 * **Gran puerta:** Fácilmente distinguibles, estas puertas se cierran nada más cruzar el jugador, sirven para indicar que se enfrenta a una zona nueva o para librarse de la momia (temporalmente). Su función es dar al jugador un momento de seguridad. 
+En algún momento podría haber más de una puerta, con un símbolo inscrito. El jugador podría arriesgarse a elegir o buscar el símbolo en el "altar" (que se encuentra por el mapa) 
 
 
 ***

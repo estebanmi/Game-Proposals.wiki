@@ -2,8 +2,29 @@
 * Referencias: [Super Mario Bros.](https://www.youtube.com/watch?v=ia8bhFoqkVE&t=4s), [Super Meat Boy](https://www.youtube.com/watch?v=snaionoxjos&t=16s), [Runner](https://www.youtube.com/watch?v=RKFJHH9iklQ)
 
 ### Idea:
-El jugador despierta dentro de un sarcófago en el interior de una pirámide y su objetivo es escapar al exterior.
-La pirámide esta llena de puzles y trampas. También habría una momia (único personaje del juego) que te persigue y debes evitar.
+El jugador controla un loco en un manicomio con el objetivo de escapar. Por el escenario hay repartidas varias pastillas para controlar la locura. El nivel de locura aumenta con el tiempo haciendo que el jugador pase por diferentes fases, durante las cuales el juego se altera. Al principio el jugador juega de forma "normal" sin casi enemigos y a medida que avanza en las fases, la velocidad del personaje aumenta y algunos personajes u objetos del mapa se vuelven peligrosos o más peligrosos. 
+
+Posibles fases(velocidad):
+
+* Fase 1: Calma (x1)
+* Fase 2: Nervios (x1.5)
+* Fase 3: Locura (x2)
+* Fase 4: Demencia Total (x3)
+
+Posibles enemigos(fase1/fase2/fase3/fase4):
+
+* **Doctor** (inofensivo/daño por contacto/canibal/asesino armado)
+* **Fichero** (inofensivo/te mira/muerde/salta y muerde)
+* **Plantas** (inofensivo/aspecto maligno/muerde/dispara)
+* **Pajarito** (inofensivo/cuervo/buitre/dragon)
+* **Gato** (inofensivo/huye/huye/tigre)
+* **Camilla** (inofensivo/inofensivo/cama elástica/cama elástica)
+
+**Es interesante que algunos objetos tengan menos de 4 estados o que sean beneficios con más nivel de locura**
+
+Lo interesante del juego sería ofrecer un speedrun en el que el jugador decide cuánto arriesgar (comiendo o no pastillas) para aumentar su velocidad y peligros del mapa. Si quiere superarse tendrá que arriesgar cada vez más. 
+
+**El juego va de CORRER**
 
 ![](http://www.hotelroomsearch.net/im/hotels/fr/la-pyramide-6.jpg)
 

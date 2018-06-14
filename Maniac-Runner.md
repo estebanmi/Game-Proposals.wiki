@@ -31,8 +31,6 @@ Lo interesante del juego sería ofrecer un speedrun en el que el jugador decide 
 
 **El juego va de CORRER**
 
-![](http://www.hotelroomsearch.net/im/hotels/fr/la-pyramide-6.jpg)
-
 ### Mapa:
 Al empezar se mostraría desde el final al principio para que el jugador anticipe el camino. Podría constar de diferentes zonas: celdas de aislamiento, hospital, patio... 
 Lo interesante sería hacer que algunos saltos solo se pudieran realizar durante fases avanzadas de locura. Permitiendo así poner muchas zonas secretas o atajos para acabar antes el mapa.

@@ -42,3 +42,21 @@ En algún momento podría haber más de una puerta, con un símbolo inscrito. El
 * **Animaciones de momia** importantes (Aunque se podrían evitar las animaciones de muerte con un fundido a negro. ref: [Slenderman (end of video)](https://www.youtube.com/watch?v=-aOIarxh3Y4))
 * **Diseño complejo** (todo un reto hacer el gameplay y el mapa interesantes)
 * **Sonido**, juega un papel clave (Aunque tenemos a un músico buenísimo y motivado)
+
+###
+
+### Content:
+
+*Must:*
+* Sarcophage
+* Mummy
+* Door
+* Altar
+
+*Ideal:*
+* Search
+* Throwing torches
+* Traps
+* Hidden corridor
+
+

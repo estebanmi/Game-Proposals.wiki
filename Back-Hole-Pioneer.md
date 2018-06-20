@@ -1,4 +1,4 @@
-* Tipo: Vertical Shooter de naves
+* Tipo: Shooter Vertical de naves
 * Referencias: [1942](https://www.youtube.com/watch?v=WRnn-bhv-AE), [Braid](https://www.youtube.com/watch?v=uqtSKkyJgFM), [SuperHot](https://www.youtube.com/watch?v=vrS86l_CtAY)
 
 ### Idea:

@@ -1,5 +1,5 @@
-* Tipo: Survival horror en 1a persona (tipo linterna)
-* Referencias: [Slenderman](https://www.youtube.com/watch?v=5qeOtbYnPmI), [Alien Isolation](https://www.youtube.com/watch?v=C_7AZSzW568), [Amnesia](https://www.youtube.com/watch?v=M627-obxNzg)
+* Tipo: Vertical Shooter de naves
+* Referencias: [1942](https://www.youtube.com/watch?v=WRnn-bhv-AE), [Braid](https://www.youtube.com/watch?v=uqtSKkyJgFM), [SuperHot](https://www.youtube.com/watch?v=vrS86l_CtAY)
 
 ### Idea:
 El jugador despierta dentro de un sarcófago en el interior de una pirámide y su objetivo es escapar al exterior.

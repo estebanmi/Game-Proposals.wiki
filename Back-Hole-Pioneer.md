@@ -12,13 +12,13 @@ Hay dos líneas de tiempo, la de la partida y la del jugador.
 
 * **Game Time Line:** Es la velocidad de la partida y su longitud. Se representa con una línea y se marca al jugador sobre ella.  
 
-* **Time Combo:** Cada vez que el jugador mata un enemigo tiene un periodo de tiempo para matar a otro, acumula un punto, cada X puntos se aumenta la velocidad de la partida y los puntos conseguidos (varias fases). Ref: [Guitar Hero (Multiplier mechanic)](https://www.youtube.com/watch?v=A6iPN5YbYtg)
+* **Time Combo:** Cada vez que el jugador impacta a un enemigo tiene un periodo de tiempo para matar a otro, acumula un punto, cada X puntos se aumenta la velocidad de la partida y los puntos conseguidos (varias fases). Ref: [Guitar Hero (Multiplier mechanic)](https://www.youtube.com/watch?v=A6iPN5YbYtg)
 
 * **Danger:** Si el jugador recibe un impacto, entra en estado de "Danger" durante (N + 3)seg, pierde los Time Combo y la Game Time Line se reduce al 30% de la velocidad normal(x1) instantáneamente recuperándose hasta el estado normal(x1) en N segundos 
 
 * **Life Bar:** El jugador tiene una barra de vida que limita la cantidad de veces que puede entrar en "Danger". Si se agota la "Life Bar" el jugador retrocede instantáneamente X segundos en la "Game Time Line". REF: [U.N. Squadron (min 1:52)](https://www.youtube.com/watch?v=yHZm4YD-xzA)
 
-* **Distortion:** Si el jugador recibe un impacto durante el estado de "Danger" se guarda un CheckPoint y la Game Time Line va marcha atrás. Todo se reproduce invertido(Los enemigos se reconstruyen, las balas vuelan hacía, la puntuación se pierde,...)
+* **Distortion:** Si el jugador recibe un impacto durante el estado de "Danger" se guarda un CheckPoint y la Game Time Line va marcha atrás. Todo se reproduce invertido(Los enemigos se reconstruyen, las balas vuelan hacía, la puntuación se pierde,...). Cuando el jugador consigue un "Time Combo" se elimina la "Distortion" y la "Game Time Line" vuelve a correr hacia adelante
 
 * **Regnad:** Si el jugador recibe un impacto durante la "Distortion" puede entrar en "Danger" otra vez. Esto es lo que llamaremos "Regnad". Si recibe un impacto durante esta fase retrocede instantáneamente X segundos en la "Game Time Line" 
 

@@ -22,7 +22,13 @@ Hay dos líneas de tiempo, la de la partida y la del jugador.
 
 * **Distortion:** Si el jugador recibe un impacto durante el estado de "Danger" se guarda un CheckPoint y la Game Time Line va marcha atrás. Todo se reproduce invertido(Los enemigos se reconstruyen, las balas vuelan hacía, la puntuación se pierde,...). Cuando el jugador consigue un "Time Combo" se elimina la "Distortion" y la "Game Time Line" vuelve a correr hacia adelante
 
-* **Regnad:** Si el jugador recibe un impacto durante la "Distortion" puede entrar en "Danger" otra vez. Esto es lo que llamaremos "Regnad". Si recibe un impacto durante esta fase retrocede instantáneamente X segundos en la "Game Time Line" 
+* **Regnad:** Si el jugador recibe un impacto durante la "Distortion" puede entrar en "Danger" otra vez. Esto es lo que llamaremos "Regnad". Si recibe un impacto durante esta fase retrocede instantáneamente X segundos en la "Game Time Line"
+
+* **Time Buff:** El jugador dispone de una barra de energía para gastar en aumentar su velocidad de movimiento y cadencia de disparo durante pocos segundos. Se acumula. Como mucho podría usarla dos veces a la vez, aunque algún item podría evitar este límite. Se usaría para esquivar rápidamente y/o aumentar el daño inflingido
+ 
+* **Time Debuff:** Algunos poderes enemigos (o minas) pueden mermar la velocidad de acción del jugador, reduciendo su velocidad y cadencia de disparo
+
+
 
 
 ***

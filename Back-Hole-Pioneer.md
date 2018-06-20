@@ -12,7 +12,7 @@ Hay dos líneas de tiempo, la de la partida y la del jugador.
 
 * **Game Time Line:** Es la velocidad de la partida y su longitud. Se representa con una línea y se marca al jugador sobre ella. 
 
-![](https://image.ibb.co/fDzEjd/GTL.jpg)
+![](https://image.ibb.co/kaWfqJ/GTL.jpg)
 
 * **Time Combo:** Cada vez que el jugador impacta a un enemigo tiene un periodo de tiempo para matar a otro, acumula un punto, cada X puntos se aumenta la velocidad de la partida, la potencia de fuego y los puntos conseguidos (varias fases). Ref: [Guitar Hero (Multiplier mechanic)](https://www.youtube.com/watch?v=A6iPN5YbYtg)
 

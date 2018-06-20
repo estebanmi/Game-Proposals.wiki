@@ -60,6 +60,30 @@ Hay dos líneas de tiempo, la de la partida y la del jugador.
 * **Minas:** Explotan por proximidad (pueden causar "distortion" o "Debuff")
 
 ***
+###Loot
+Al matar enemigos y/o objetos existe la posibilidad de que dejen un "Item" al azar. Las probabilidades de que caigan y su rareza la determina el multiplicador de "Time Combo"
+
+###Items (provisional)
+
+* **Overcharge:** Durante unos segundos el jugador multiplica la capacidad "Time Buff" (x2, x4)
+* **Light Speed:** Durante unos segundos multiplica los "Time Combo" y la velocidad del juego (x2)
+* **Time Anomaly:** Durante unos segundos se invierte la GTL 
+* **Big Bang:** Destruye todos los enemigos y balas en pantalla
+* **WormHole:** Debería estar aquí?
+* **Back Time:** El jugador reproduce (automáticamente) todas sus acciones 3 seg hacía atrás, recuperando vida y recursos
+* **Alien Sample:** Puntuación extra
+
+###Rareza
+
+Los objetos pueden tener 4 rarezas:
+* White: uso normal
+* Blue: uso aumentado
+* Purple: uso muy aumentado
+* Orange: uso muy aumentado y capacidad adicional
+(Por determinar como afecta la rareza a cada Item)
+
+
+***
 
 ### Boss
 

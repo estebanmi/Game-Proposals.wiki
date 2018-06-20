@@ -14,7 +14,7 @@ Hay dos líneas de tiempo, la de la partida y la del jugador.
 
 * **Time Combo:** Cada vez que el jugador mata un enemigo tiene un periodo de tiempo para matar a otro, acumula un punto, cada X puntos se aumenta la velocidad de la partida y los puntos conseguidos (varias fases). Ref: [Guitar Hero (Multiplier mechanic)](https://www.youtube.com/watch?v=A6iPN5YbYtg)
 
-* **Danger:** Si el jugador recibe un impacto, entra en estado de "Danger" durante (N + 3)seg y la Game Time Line se reduce al 30% de la velocidad normal(x1) instantáneamente y aumenta hasta el estado normal(x1) en N segundos 
+* **Danger:** Si el jugador recibe un impacto, entra en estado de "Danger" durante (N + 3)seg, pierde los Time Combo y la Game Time Line se reduce al 30% de la velocidad normal(x1) instantáneamente recuperándose hasta el estado normal(x1) en N segundos 
 
 * **Life Bar:** El jugador tiene una barra de vida que limita la cantidad de veces que puede entrar en "Danger". Si se agota la "Life Bar" el jugador retrocede instantáneamente X segundos en la "Game Time Line". REF: [U.N. Squadron (min 1:52)](https://www.youtube.com/watch?v=yHZm4YD-xzA)
 

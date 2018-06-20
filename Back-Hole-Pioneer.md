@@ -13,7 +13,10 @@ Hay dos líneas de tiempo, la de la partida y la del jugador.
 * **Game Time Line:** 
 
 * **Time Combo:** Cada vez que el jugador mata un enemigo tiene un periodo de tiempo para matar a otro, acumula un punto, cada X puntos se aumenta la velocidad de la partida y los puntos conseguidos (varias fases). Ref: [Guitar Hero (Multiplier mechanic)](https://www.youtube.com/watch?v=A6iPN5YbYtg)
-* **Impacto:** Si el jugador recibe un impacto, entra en estado de "Peligro", la Game Time Line se reduce al 30% de la velocidad normal(x1) instantáneamente y aumenta hasta el estado normal(x1). Si el jugador recibe un impacto durante esta recuperación
+
+* **Danger:** Si el jugador recibe un impacto, entra en estado de "Danger" durante (N + 1) y la Game Time Line se reduce al 30% de la velocidad normal(x1) instantáneamente y aumenta hasta el estado normal(x1) en N segundos. 
+
+* **Distortion:** Si el jugador recibe un impacto durante el estado de "Danger" se guarda un punto  la Game Time Line va marcha atrás
 
 ***
 

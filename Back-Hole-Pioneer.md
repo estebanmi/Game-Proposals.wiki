@@ -16,7 +16,7 @@ Hay dos líneas de tiempo, la de la partida y la del jugador.
 
 * **Danger:** Si el jugador recibe un impacto, entra en estado de "Danger" durante (N + 3)seg y la Game Time Line se reduce al 30% de la velocidad normal(x1) instantáneamente y aumenta hasta el estado normal(x1) en N segundos 
 
-* **Life Bar:** El jugador tiene una barra de vida que limita la cantidad de veces que puede entrar en "Danger". Si se agota la "Life Bar" el jugador retrocede instantáneamente X segundos en la "Game Time Line"
+* **Life Bar:** El jugador tiene una barra de vida que limita la cantidad de veces que puede entrar en "Danger". Si se agota la "Life Bar" el jugador retrocede instantáneamente X segundos en la "Game Time Line". REF: [U.N. Squadron (min 1:52)](https://www.youtube.com/watch?v=yHZm4YD-xzA)
 
 * **Distortion:** Si el jugador recibe un impacto durante el estado de "Danger" se guarda un CheckPoint y la Game Time Line va marcha atrás. Todo se reproduce invertido(Los enemigos se reconstruyen, las balas vuelan hacía, la puntuación se pierde,...)
 

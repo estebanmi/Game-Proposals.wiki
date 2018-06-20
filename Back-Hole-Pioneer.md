@@ -75,6 +75,7 @@ Al matar enemigos y/o objetos existe la posibilidad de que dejen un "Item" al az
 * **WormHole:** Debería estar aquí?
 * **Back Time:** El jugador reproduce (automáticamente) todas sus acciones 3 seg hacía atrás, recuperando vida y recursos
 * **Alien Sample:** Puntuación extra
+* **Escudo:** Protege al jugador de un impacto
 
 ###Rareza
 

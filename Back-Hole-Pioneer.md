@@ -50,6 +50,7 @@ Hay dos líneas de tiempo, la de la partida y la del jugador.
 * **Ráfagas:** Algunos enemigos disparan ráfagas de balas al jugador
 * **Kamikaze:** Algunos enemigos se lanzan contra el jugador
 * **Explosivo:** Algunos enemigos crean una explosión de área al morir
+* **Fragmentable:** Algunos enemigos son tan peligrosos al explotar que si se reconstruyen marcha atrás pueden ser muy peligrosos (mejor no matarlos)
 * **Meteoritos:** Flotan sin control (destruibles)
 * **Minas:** Explotan por proximidad (pueden causar "distortion" o "Debuff")
 

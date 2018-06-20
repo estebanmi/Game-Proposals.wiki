@@ -28,8 +28,26 @@ Hay dos líneas de tiempo, la de la partida y la del jugador.
  
 * **Time Debuff:** Algunos poderes enemigos (o minas) pueden mermar la velocidad de acción del jugador, reduciendo su velocidad y cadencia de disparo
 
+### Enemigos
 
-
+* **Distortion:** Algunos enemigos pueden causar "distortion" directamente
+* **Distorted:** Algunos enemigos se pueden reproducir invertidos (Se reconstruyen, vuelven sus balas...)
+* **Spawn:** Los enemigos aparecen de diferentes formas:
+    * Desde arriba
+    * Desde los lados
+    * Desde abajo
+    * Desde otro plano (se ven venir como si estuvieran debajo del agua)
+    * Desde la cámara (caen en picado)
+    * Aparecen de repente en cualquier punto
+    * Se reconstruyen (Distorted)
+* **Escudos:** Algunos enemigos pueden tener escudos (necesitan más impactos para ser derribados)
+* **Matriz Protectora:** Algunos enemigos protegen las naves de su alrededor (hay que matarlos antes)
+* **Disparo:** Algunos enemigos disparan balas al jugador
+* **Ráfagas:** Algunos enemigos disparan ráfagas de balas al jugador
+* **Kamikaze:** Algunos enemigos se lanzan contra el jugador
+* **Explosivo:** Algunos enemigos crean una explosión de área al morir
+* **Meteoritos:** Flotan sin control (destruibles)
+* **Minas:** Explotan por proximidad (pueden causar "distortion" o "Debuff")
 
 ***
 

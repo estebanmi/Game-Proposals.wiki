@@ -28,7 +28,9 @@ Hay dos líneas de tiempo, la de la partida y la del jugador.
  
 * **Time Debuff:** Algunos poderes enemigos (o minas) pueden mermar la velocidad de acción del jugador, reduciendo su velocidad y cadencia de disparo
 
-### Enemigos
+***
+
+### Enemigos (provisional, por acotar)
 
 * **Distortion:** Algunos enemigos pueden causar "distortion" directamente
 * **Distorted:** Algunos enemigos se pueden reproducir invertidos (Se reconstruyen, vuelven sus balas...)
@@ -51,4 +53,7 @@ Hay dos líneas de tiempo, la de la partida y la del jugador.
 
 ***
 
+### Boss
+
+...
 

@@ -28,6 +28,8 @@ Hay dos líneas de tiempo, la de la partida y la del jugador.
  
 * **Time Debuff:** Algunos poderes enemigos (o minas) pueden mermar la velocidad de acción del jugador, reduciendo su velocidad y cadencia de disparo
 
+* **WormHole:** Cuando aparecen el jugador puede entrar en ellos para saltar por la Game Time Line. Normalmente están ocultos y algunos eventos los rebelan. Es posible que te lleven hacia atrás en la GTL
+
 ***
 
 ### Enemigos (provisional, por acotar)

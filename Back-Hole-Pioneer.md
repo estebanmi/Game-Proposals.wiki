@@ -2,10 +2,9 @@
 * Referencias: [1942](https://www.youtube.com/watch?v=WRnn-bhv-AE), [Braid](https://www.youtube.com/watch?v=uqtSKkyJgFM), [SuperHot](https://www.youtube.com/watch?v=vrS86l_CtAY)
 
 ### Idea:
-El jugador despierta dentro de un sarcófago en el interior de una pirámide y su objetivo es escapar al exterior.
-La pirámide esta llena de puzles y trampas. También habría una momia (único personaje del juego) que te persigue y debes evitar.
+El jugador pilota una nave dentro de un agujero negro enfrentándose a cientos de enemigos. El tiempo se ve afectado por varias mecánicas, algunas controladas por el jugador y otras, no
 
-![](http://www.hotelroomsearch.net/im/hotels/fr/la-pyramide-6.jpg)
+![](https://media.fromthegrapevine.com/assets/images/2015/8/interstellar-black-hole.jpg.480x0_q71_crop-scale.jpg)
 
 ### Principales mecánicas:
 * **Antorchas:** El jugador recoge antorchas de las paredes para iluminar su camino, una vez cogida se empiezan a consumir en el tiempo, con las antorchas se pueden realizar varias acciones, una de ellas usarla a forma de bengala para distraer a la momia.

@@ -63,8 +63,11 @@ Hay dos líneas de tiempo, la de la partida y la del jugador.
 ###Loot
 Al matar enemigos y/o objetos existe la posibilidad de que dejen un "Item" al azar. Las probabilidades de que caigan y su rareza la determina el multiplicador de "Time Combo"
 
-###Items (provisional)
+###Items (muy provisional)
 
+* **Láser:** Arma nueva. Mucho daño. Aumenta con el tiempo fijado en el blanco. Sin Área de efecto (100ue)
+* **Misiles guiados:** Arma nueva. Persigue a lo enemigos. Área de efecto reducida (30u)
+* **Misiles de fragmentación:** Dispara un misil que estalla a media distancia. Gran área de efecto (10u)
 * **Overcharge:** Durante unos segundos el jugador multiplica la capacidad "Time Buff" (x2, x4)
 * **Light Speed:** Durante unos segundos multiplica los "Time Combo" y la velocidad del juego (x2)
 * **Time Anomaly:** Durante unos segundos se invierte la GTL 
@@ -76,11 +79,11 @@ Al matar enemigos y/o objetos existe la posibilidad de que dejen un "Item" al az
 ###Rareza
 
 Los objetos pueden tener 4 rarezas:
-* White: uso normal
-* Blue: uso aumentado
-* Purple: uso muy aumentado
-* Orange: uso muy aumentado y capacidad adicional
-(Por determinar como afecta la rareza a cada Item)
+* Normal (Blanco): uso normal
+* Raro (Azul): uso aumentado
+* Épico (Púrpura): uso muy aumentado
+* Legendario (Naranja): uso muy aumentado y capacidad adicional
+(Por determinar como afecta la rareza a cada Item, Ej: Un WormHole Legendario teletransporta al jugador al Boss final (Si hay más de un nivel podría adelantarlos))
 
 
 ***

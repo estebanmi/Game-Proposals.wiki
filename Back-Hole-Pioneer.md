@@ -39,7 +39,8 @@ Hay dos líneas de tiempo, la de la partida y la del jugador.
 ### Enemigos (provisional, por acotar)
 
 * **Distortion:** Algunos enemigos pueden causar "distortion" directamente
-* **Distorted:** Algunos enemigos se pueden reproducir invertidos (Se reconstruyen, vuelven sus balas...)
+* **Distorted:** Algunos enemigos se pueden reproducir invertidos (Se reconstruyen, vuelven sus balas...). Destruir un enemigo que se está reproduciendo invertido desaparece con un destello (No se fragmenta)
+
 * **Spawn:** Los enemigos aparecen de diferentes formas:
     * Desde arriba
     * Desde los lados

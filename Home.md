@@ -8,6 +8,7 @@
 * [The Pyramid](https://github.com/estebanmi/Proposals/wiki/the-Pyramid)
 * [Pyromania](https://github.com/estebanmi/Proposals/wiki/Pyromania)
 * [Maniac Runner](https://github.com/estebanmi/Proposals/wiki/Maniac-Runner)
+* [Black Hole Pioneer](https://github.com/estebanmi/Proposals/wiki/Back-Hole-Pioneer)
 
 ## Propuestas para los otros grupos:
 * [Island Show](https://github.com/estebanmi/Proposals/wiki/Island-Show)

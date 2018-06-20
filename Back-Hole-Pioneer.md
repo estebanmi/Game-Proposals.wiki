@@ -30,6 +30,8 @@ Hay dos líneas de tiempo, la de la partida y la del jugador.
 
 * **WormHole:** Cuando aparecen el jugador puede entrar en ellos para saltar por la Game Time Line. Normalmente están ocultos y algunos eventos los rebelan. Es posible que te lleven hacia atrás en la GTL
 
+![](https://pre00.deviantart.net/0914/th/pre/f/2015/149/d/e/a_psuedo_realistic_wormhole_by_likeonions-d8v8dp0.png)
+
 ***
 
 ### Enemigos (provisional, por acotar)

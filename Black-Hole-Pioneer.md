@@ -93,3 +93,10 @@ Los objetos pueden tener 4 rarezas:
 
 ...
 
+***
+
+### UI
+
+* La pantalla del jugador se va rompiendo con la vida que baja
+* Camera shake al recibir impactos
+* Vibracion del mando que aumenta con la velocidad

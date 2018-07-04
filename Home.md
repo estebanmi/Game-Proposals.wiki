@@ -10,7 +10,7 @@
 * [Maniac Runner](https://github.com/estebanmi/Proposals/wiki/Maniac-Runner)
 * [Black Hole Pioneer](https://github.com/estebanmi/Proposals/wiki/Black-Hole-Pioneer)
 
-## Propuestas para los otros grupos:
+## Proposals for other groups:
 * [Island Show](https://github.com/estebanmi/Proposals/wiki/Island-Show)
 * [Run 4 your life](https://github.com/estebanmi/Proposals/wiki/Run-4-your-life)
 

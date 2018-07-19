@@ -1,5 +1,3 @@
-![](https://media.giphy.com/media/l378wWe3LgUanbdks/giphy.gif)
-
 
 ## Game Vision
 Juego de plataformas, de ritmo alto, mezcla de [Super MeatBoy](https://www.youtube.com/watch?v=snaionoxjos) + [Mario Maker](https://www.youtube.com/watch?v=LIeqztXkzu0) con algunas mecánicas de [Snake Rattle & Roll](https://www.youtube.com/watch?v=r1aFoGEWHFA). El jugador controla un pollito que introducen en una máquina de matar pollitos. A la vez que juega se reproducen 5/10/20 repeticiones ([referencia](https://www.youtube.com/watch?v=92R_5uuQltQ)) de pollitos que son grabaciones de partidas de otros jugadores (posibles amigos de facebook) para dar la impresión de que hay muchos pollitos. sirve para fomentar la competición y como guía para el jugador.

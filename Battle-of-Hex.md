@@ -2,7 +2,7 @@
 
 * You have a number of Commanders (ref: [Romance of the three kingdoms XI](https://www.youtube.com/watch?v=-ZWly1t4ObI))
 
-![](http://kongming.net/11/i/o/stat/LuBuYoung.jpg)
+![](http://1.bp.blogspot.com/-bSSFpxN9j6M/TrcNTvBKY0I/AAAAAAAAACw/jsJi87Q1MCA/s1600/Chang+Sha+siege.png)
 
 * Commander skills:
     * Leadership
@@ -10,11 +10,18 @@
     * Intellect
     * Diplomacy
     * Loyalty
+
+![](http://kongming.net/11/i/o/stat/LuBuYoung.jpg)
+
 * You can issue an order per Commander
+
+![](http://lpix.org/1847791/gsdx_20141102231959.jpg)
+
 * Order types:
     * Command army
     * Manage resource
     * Manage city
+
 
 
 * You a Circle of trust

@@ -12,10 +12,12 @@
     * Command army
     * Manage resource
     * Manage city
-    * Right Hand
+
 
 * You a Circle of trust
     * The closer comander, the better commander
     * The closer to you, the more improved commander
     * The closer to you, the more dangerous  in case of betrayal  
+
+        * Right Hand
  

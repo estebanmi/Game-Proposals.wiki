@@ -18,6 +18,7 @@
 * You can issue an order per Commander
 
 ![](http://lpix.org/1847791/gsdx_20141102231959.jpg)
+![](https://image.ibb.co/jp62zJ/wowgarrison.jpg)
 
 * Order types:
     * Command army

@@ -34,3 +34,6 @@
 
         * Right Hand
  
+* Enemy
+
+![](https://image.ibb.co/fY9KDd/Enemy_Skills.jpg)

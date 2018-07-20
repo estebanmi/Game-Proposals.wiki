@@ -25,6 +25,7 @@
     * Manage resource
     * Manage city
 
+![](https://image.ibb.co/hSRKeJ/Heroes_Skills.jpg)
 
 
 * You a Circle of trust

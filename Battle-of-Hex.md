@@ -3,6 +3,7 @@
 * You have a number of Commanders (ref: [Romance of the three kingdoms XI](https://www.youtube.com/watch?v=-ZWly1t4ObI))
 
 ![](http://1.bp.blogspot.com/-bSSFpxN9j6M/TrcNTvBKY0I/AAAAAAAAACw/jsJi87Q1MCA/s1600/Chang+Sha+siege.png)
+![](http://wowimg.zamimg.com/uploads/guide/images/4500.jpg)
 
 * Commander skills:
     * Leadership

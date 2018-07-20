@@ -2,7 +2,7 @@
 
 * You have a number of Commanders (ref: [Romance of the three kingdoms XI](https://www.youtube.com/watch?v=-ZWly1t4ObI))
 
-![](http://www.mobygames.com/images/shots/l/363397-romance-of-the-three-kingdoms-xi-windows-screenshot-each-officer.jpg)
+![](http://kongming.net/11/i/o/stat/LuBuYoung.jpg)
 
 * Commander skills:
     * Leadership

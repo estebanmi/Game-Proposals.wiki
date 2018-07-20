@@ -4,6 +4,7 @@
 
 ![](http://1.bp.blogspot.com/-bSSFpxN9j6M/TrcNTvBKY0I/AAAAAAAAACw/jsJi87Q1MCA/s1600/Chang+Sha+siege.png)
 ![](http://wowimg.zamimg.com/uploads/guide/images/4500.jpg)
+![](http://i.imgur.com/CuN4xT4.jpg)
 
 * Commander skills:
     * Leadership

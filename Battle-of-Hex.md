@@ -14,6 +14,7 @@
     * Loyalty
 
 ![](http://kongming.net/11/i/o/stat/LuBuYoung.jpg)
+![](https://image.ibb.co/hdLq3d/Resources_Skills.jpg)
 
 * You can issue an order per Commander
 

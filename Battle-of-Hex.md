@@ -6,7 +6,7 @@
 ![](http://wowimg.zamimg.com/uploads/guide/images/4500.jpg)
 ![](http://i.imgur.com/CuN4xT4.jpg)
 
-* Commander skills:
+* Commander skills: (ref: [Wow Garrison followers](https://www.youtube.com/watch?v=GXWfo66IAlU))
     * Leadership
     * Warcraft
     * Intellect

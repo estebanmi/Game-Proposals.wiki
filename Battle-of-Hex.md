@@ -35,7 +35,7 @@
     * The closer to you, the more dangerous  in case of betrayal  
 
         * Right Hand
-![](https://image.ibb.co/moOuZJ/Circleof_Confidence.jpg)
+![](https://image.ibb.co/btYggy/Circleof_Confidence.jpg)
 
 ![](https://s-media-cache-ak0.pinimg.com/originals/8d/89/67/8d89672bc62aab36b55bfd40cc38f5c1.jpg) 
 

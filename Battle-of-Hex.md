@@ -36,7 +36,9 @@
 
         * Right Hand
 ![](https://image.ibb.co/moOuZJ/Circleof_Confidence.jpg)
- 
+
+![](https://s-media-cache-ak0.pinimg.com/originals/8d/89/67/8d89672bc62aab36b55bfd40cc38f5c1.jpg) 
+
 * Enemy
 
 ![](https://image.ibb.co/fY9KDd/Enemy_Skills.jpg)

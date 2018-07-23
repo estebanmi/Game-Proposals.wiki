@@ -7,11 +7,14 @@
 ![](http://i.imgur.com/CuN4xT4.jpg)
 
 * Commander skills: (ref: [Wow Garrison followers](https://www.youtube.com/watch?v=GXWfo66IAlU))
-    * Leadership
+    * Charisma
+        * Eficiencia gestionando trabajadores/soldados
     * Warcraft
+        * Probabilidades de ganar en batalla
     * Intellect
-    * Diplomacy
-    * Loyalty
+        * Si colocas un comandante en un hexagono, ese hexagono da info falsa al jugador enemigo
+    * Confidence
+        * Probabilidades de ascenso/traicion 
 
 ![](http://kongming.net/11/i/o/stat/LuBuYoung.jpg)
 ![](https://image.ibb.co/hdLq3d/Resources_Skills.jpg)

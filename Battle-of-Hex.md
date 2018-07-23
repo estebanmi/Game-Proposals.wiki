@@ -1,4 +1,5 @@
 **Game Phases**
+1. Resources
 1. Orders
 1. Result
 

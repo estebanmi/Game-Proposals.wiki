@@ -1,3 +1,10 @@
+**Game Phases**
+1. Orders
+1. Result
+
+
+
+
 
 
 * You have a number of Commanders (ref: [Romance of the three kingdoms XI](https://www.youtube.com/watch?v=-ZWly1t4ObI))

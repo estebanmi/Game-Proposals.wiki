@@ -60,10 +60,10 @@ Hay dos líneas de tiempo, la de la partida y la del jugador.
 * **Minas:** Explotan por proximidad (pueden causar "distortion" o "Debuff")
 
 ***
-###Loot
+### Loot
 Al matar enemigos y/o objetos existe la posibilidad de que dejen un "Item" al azar. Las probabilidades de que caigan y su rareza la determina el multiplicador de "Time Combo"
 
-###Items (muy provisional)
+### Items (muy provisional)
 
 * **Láser:** Arma nueva. Mucho daño. Aumenta con el tiempo fijado en el blanco. Sin Área de efecto (100ue)
 * **Misiles guiados:** Arma nueva. Persigue a lo enemigos. Área de efecto reducida (30u)
@@ -77,7 +77,7 @@ Al matar enemigos y/o objetos existe la posibilidad de que dejen un "Item" al az
 * **Alien Sample:** Puntuación extra
 * **Escudo:** Protege al jugador de un impacto
 
-###Rareza
+### Rareza
 
 Los objetos pueden tener 4 rarezas:
 * Normal (Blanco): uso normal

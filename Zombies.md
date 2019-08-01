@@ -35,8 +35,14 @@ Cuatro jugadores se enfrentan/colaboran por reunir todos los elementos (Quest it
 * Los Zetas son muy peligrosos es mejor evitarlos o engañarlos
 * Cada X minutos entra una horda nueva por una esquina del mapa
 
-* Posible mecánica de poder de gemela de clones. Deja por donde pasa una imagen espiritual de sí misma inmóvil que actúa como señuelo y dispara donde apunta el jugador (AHORA HAY UN PODER Q ES CLONARSE Y ESO ES DIRECTAMENTE UN CLON Q SE MUEVE CON DELAY PERO Q DISPARA AL TIEMPO EN LA DIRECCION DEL RATON, EL JUGADOR PODRÁ CLONARSE MUCHISIMAS VECES, SERAN SUS VIDAS) (Referencia 00:25 [HOTS: Chromie](https://www.youtube.com/watch?v=_RzrY3g2e5E))
+* Posible mecánica de poder de gemela de clones. Deja por donde pasa una imagen espiritual de sí misma inmóvil que actúa como señuelo y dispara donde apunta el jugador 
+
+(AHORA HAY UN PODER Q ES CLONARSE Y ESO ES DIRECTAMENTE UN CLON Q SE MUEVE CON DELAY PERO Q DISPARA AL TIEMPO EN LA DIRECCION DEL RATON, EL JUGADOR PODRÁ CLONARSE MUCHISIMAS VECES, SERAN SUS VIDAS) 
+
+(Referencia 00:25 [HOTS: Chromie](https://www.youtube.com/watch?v=_RzrY3g2e5E))
 ![](https://image.ibb.co/nycK26/chromie_fire.jpg)
+
+* El jugador tendrá un Indicador q le indica un numero con la distancia al poder recogible más cercano (Metroid Radar)
 
 Logic Map
 ![](https://preview.ibb.co/dT7E0G/LogicMap.jpg)

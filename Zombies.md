@@ -13,6 +13,7 @@ Cuatro jugadores se enfrentan/colaboran por reunir todos los elementos (Quest it
 * Shooter cenital estilo [Alien Swarm](https://www.youtube.com/watch?v=v8Y91cbSjoM)
 * Los jugadores cuentan con armas y/o poderes para combatir a los enemigos
 * Los jugadores tienen una barra de **salud** y un estado de **infección**
+* Los jugadores van recogiendo ADN de los muertos. Cuando llenan la barra crean un clon de su mismos
 * Si un jugador pierde toda su salud pierde los Quest Items (estos se sitúan juntos en el edificio más cercano) y reaparece en la zona segura del centro del mapa
 * Un jugador "infectado" no puede subir al helicóptero, se ve afectado por los items y poderes especiales contra zombies y aparece un Z de su cadáver al morir.
 * Los jugadores pueden entrar en las casas para registrarlas (encontrar Quest items/Armas/NPCs) o para esconderse de una horda (esto le hará perder un tiempo valioso), **pero nunca** se muestran los interiores simplemente se señaliza que el jugador se encuentra en su interior.
